@@ -1,0 +1,26 @@
+C:\Users\DEEKSHITHA S\Desktop\Vaidh\.venv\Lib\site-packages\fitz\__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+test_coverage (test_foundation.FoundationTests.test_coverage) ... ok
+test_duplicate (test_foundation.FoundationTests.test_duplicate) ... ok
+test_failure (test_foundation.FoundationTests.test_failure) ... ok
+test_negation (test_foundation.FoundationTests.test_negation) ... ok
+test_party_names (test_foundation.FoundationTests.test_party_names) ... ok
+test_privacy (test_foundation.FoundationTests.test_privacy) ... ok
+test_revision (test_foundation.FoundationTests.test_revision) ... ok
+test_cache_boundary (test_reliability.ReliabilityTests.test_cache_boundary) ... ok
+test_claims (test_reliability.ReliabilityTests.test_claims) ... ok
+test_client (test_reliability.ReliabilityTests.test_client) ... ok
+test_deadline_attaches_only_to_adjacent_action (test_reliability.ReliabilityTests.test_deadline_attaches_only_to_adjacent_action) ... ok
+test_display_guards (test_reliability.ReliabilityTests.test_display_guards) ... ok
+test_minutes_unassigned (test_reliability.ReliabilityTests.test_minutes_unassigned) ... ok
+test_unrelated_send_not_cancelled (test_reliability.ReliabilityTests.test_unrelated_send_not_cancelled) ... ok
+test_filters (test_research.ResearchTests.test_filters) ... ok
+test_full_index (test_research.ResearchTests.test_full_index) ... ok
+test_petition_scope (test_research.ResearchTests.test_petition_scope) ... ok
+test_research_page (test_research.ResearchTests.test_research_page) ... ok
+test_sources (test_research.ResearchTests.test_sources) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 7.968s
+
+OK

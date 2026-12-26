@@ -1,0 +1,4739 @@
+{
+  "pair_counts": {
+    "total": 61,
+    "train": 40,
+    "validation": 21,
+    "questions": 12,
+    "families": 6
+  },
+  "selected": "word_features",
+  "validation": {
+    "word_features": {
+      "mrr@5": 1.0,
+      "predictions": [
+        {
+          "question_id": "T09",
+          "mrr@5": 1.0,
+          "order": [
+            {
+              "row": 44,
+              "label": 1,
+              "score": 0.96527974260007
+            },
+            {
+              "row": 42,
+              "label": 1,
+              "score": 0.9460010265162324
+            },
+            {
+              "row": 43,
+              "label": 1,
+              "score": 0.9296395948677556
+            },
+            {
+              "row": 41,
+              "label": 1,
+              "score": 0.909412688358165
+            },
+            {
+              "row": 45,
+              "label": 1,
+              "score": 0.8298371522703724
+            },
+            {
+              "row": 61,
+              "label": 0,
+              "score": 0.13446640107119928
+            }
+          ]
+        },
+        {
+          "question_id": "T10",
+          "mrr@5": 1.0,
+          "order": [
+            {
+              "row": 49,
+              "label": 1,
+              "score": 0.9702524317761799
+            },
+            {
+              "row": 50,
+              "label": 1,
+              "score": 0.9575105191909572
+            },
+            {
+              "row": 46,
+              "label": 1,
+              "score": 0.9543708615409974
+            },
+            {
+              "row": 47,
+              "label": 1,
+              "score": 0.8978330610072868
+            },
+            {
+              "row": 48,
+              "label": 0,
+              "score": 0.4715790648545848
+            }
+          ]
+        },
+        {
+          "question_id": "T11",
+          "mrr@5": 1.0,
+          "order": [
+            {
+              "row": 54,
+              "label": 1,
+              "score": 0.5537671449369397
+            },
+            {
+              "row": 55,
+              "label": 1,
+              "score": 0.5492398096557229
+            },
+            {
+              "row": 53,
+              "label": 1,
+              "score": 0.46126528814805445
+            },
+            {
+              "row": 51,
+              "label": 0,
+              "score": 0.06585589028214359
+            },
+            {
+              "row": 52,
+              "label": 0,
+              "score": 0.06499490691574143
+            }
+          ]
+        },
+        {
+          "question_id": "T12",
+          "mrr@5": 1.0,
+          "order": [
+            {
+              "row": 60,
+              "label": 1,
+              "score": 0.7379977149240238
+            },
+            {
+              "row": 57,
+              "label": 0,
+              "score": 0.6674042593259826
+            },
+            {
+              "row": 58,
+              "label": 0,
+              "score": 0.5571261076976436
+            },
+            {
+              "row": 56,
+              "label": 0,
+              "score": 0.4860715553096961
+            },
+            {
+              "row": 59,
+              "label": 0,
+              "score": 0.08569802289588609
+            }
+          ]
+        }
+      ]
+    },
+    "word_and_char_features": {
+      "mrr@5": 1.0,
+      "predictions": [
+        {
+          "question_id": "T09",
+          "mrr@5": 1.0,
+          "order": [
+            {
+              "row": 44,
+              "label": 1,
+              "score": 0.99221337276477
+            },
+            {
+              "row": 41,
+              "label": 1,
+              "score": 0.9795339911268288
+            },
+            {
+              "row": 45,
+              "label": 1,
+              "score": 0.9781556872324043
+            },
+            {
+              "row": 42,
+              "label": 1,
+              "score": 0.9658499019447242
+            },
+            {
+              "row": 43,
+              "label": 1,
+              "score": 0.9456796551142393
+            },
+            {
+              "row": 61,
+              "label": 0,
+              "score": 0.08366731847933061
+            }
+          ]
+        },
+        {
+          "question_id": "T10",
+          "mrr@5": 1.0,
+          "order": [
+            {
+              "row": 46,
+              "label": 1,
+              "score": 0.9844775891833756
+            },
+            {
+              "row": 49,
+              "label": 1,
+              "score": 0.9835087865351374
+            },
+            {
+              "row": 50,
+              "label": 1,
+              "score": 0.9728773483066534
+            },
+            {
+              "row": 47,
+              "label": 1,
+              "score": 0.8730051702964298
+            },
+            {
+              "row": 48,
+              "label": 0,
+              "score": 0.5221407015236066
+            }
+          ]
+        },
+        {
+          "question_id": "T11",
+          "mrr@5": 1.0,
+          "order": [
+            {
+              "row": 54,
+              "label": 1,
+              "score": 0.855650543713473
+            },
+            {
+              "row": 55,
+              "label": 1,
+              "score": 0.6622273323464707
+            },
+            {
+              "row": 53,
+              "label": 1,
+              "score": 0.5664657255447246
+            },
+            {
+              "row": 52,
+              "label": 0,
+              "score": 0.15540884402386243
+            },
+            {
+              "row": 51,
+              "label": 0,
+              "score": 0.0622514267253031
+            }
+          ]
+        },
+        {
+          "question_id": "T12",
+          "mrr@5": 1.0,
+          "order": [
+            {
+              "row": 60,
+              "label": 1,
+              "score": 0.9372712846997693
+            },
+            {
+              "row": 58,
+              "label": 0,
+              "score": 0.8556286197352158
+            },
+            {
+              "row": 57,
+              "label": 0,
+              "score": 0.8018789011784302
+            },
+            {
+              "row": 56,
+              "label": 0,
+              "score": 0.5462731399837102
+            },
+            {
+              "row": 59,
+              "label": 0,
+              "score": 0.22700883636188407
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "averages": {
+    "hybrid": {
+      "recall@5": 0.6,
+      "mrr@5": 0.55
+    },
+    "word_features": {
+      "recall@5": 0.6,
+      "mrr@5": 0.4833333333333333
+    },
+    "word_and_char_features": {
+      "recall@5": 0.6,
+      "mrr@5": 0.6
+    }
+  },
+  "public_predictions": [
+    {
+      "query_id": "Q01",
+      "method": "hybrid",
+      "recall@5": 1.0,
+      "mrr@5": 0.5,
+      "results": [
+        {
+          "passage_id": "sc-26aa2adfaf277f30:7505:8551",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 7505,
+          "end": 8551,
+          "score": 0.032018442622950824
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:23315:24393",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 23315,
+          "end": 24393,
+          "score": 0.031544957774465976
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:10926:11941",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 10926,
+          "end": 11941,
+          "score": 0.0315136476426799
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:60201:61287",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 60201,
+          "end": 61287,
+          "score": 0.03021353930031804
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:25024:26079",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 25024,
+          "end": 26079,
+          "score": 0.03007688828584351
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:29182:30251",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 29182,
+          "end": 30251,
+          "score": 0.029211087420042643
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:80129:81150",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 80129,
+          "end": 81150,
+          "score": 0.02877846790890269
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:26694:27718",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 26694,
+          "end": 27718,
+          "score": 0.028373015873015873
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:59402:60416",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 59402,
+          "end": 60416,
+          "score": 0.027777777777777776
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:8330:9426",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 8330,
+          "end": 9426,
+          "score": 0.027692895339954164
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:61085:62126",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 61085,
+          "end": 62126,
+          "score": 0.026860955056179775
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:5891:6899",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 5891,
+          "end": 6899,
+          "score": 0.026856524873828405
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:10094:11089",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 10094,
+          "end": 11089,
+          "score": 0.026754075124025514
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:65238:66322",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 65238,
+          "end": 66322,
+          "score": 0.02667140825035562
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:11744:12778",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 11744,
+          "end": 12778,
+          "score": 0.02651914295749912
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:28326:29384",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 28326,
+          "end": 29384,
+          "score": 0.0264301860545992
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:6698:7687",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 6698,
+          "end": 7687,
+          "score": 0.0259915611814346
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:86913:87939",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 86913,
+          "end": 87939,
+          "score": 0.025728708679368183
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:56922:57936",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 56922,
+          "end": 57936,
+          "score": 0.025478740668614087
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:21574:22688",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 21574,
+          "end": 22688,
+          "score": 0.02528560548362529
+        }
+      ]
+    },
+    {
+      "query_id": "Q01",
+      "method": "word_features",
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "results": [
+        {
+          "passage_id": "sc-796c056cd27c4167:23315:24393",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 23315,
+          "end": 24393,
+          "score": 0.9912898654680273
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:60201:61287",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 60201,
+          "end": 61287,
+          "score": 0.9906825904273167
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:28326:29384",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 28326,
+          "end": 29384,
+          "score": 0.9627876842866728
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:29182:30251",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 29182,
+          "end": 30251,
+          "score": 0.9597196774924414
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:8330:9426",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 8330,
+          "end": 9426,
+          "score": 0.9591441908190024
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:59402:60416",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 59402,
+          "end": 60416,
+          "score": 0.92959480931785
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:26694:27718",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 26694,
+          "end": 27718,
+          "score": 0.9166630485219539
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:65238:66322",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 65238,
+          "end": 66322,
+          "score": 0.8902945663580801
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:5891:6899",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 5891,
+          "end": 6899,
+          "score": 0.8891658137469485
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:11744:12778",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 11744,
+          "end": 12778,
+          "score": 0.8719503706745607
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:86913:87939",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 86913,
+          "end": 87939,
+          "score": 0.8393697883124587
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:10094:11089",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 10094,
+          "end": 11089,
+          "score": 0.8313370731925798
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:80129:81150",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 80129,
+          "end": 81150,
+          "score": 0.8284817231909704
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:7505:8551",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 7505,
+          "end": 8551,
+          "score": 0.8253358279660027
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:10926:11941",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 10926,
+          "end": 11941,
+          "score": 0.7316179204563404
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:6698:7687",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 6698,
+          "end": 7687,
+          "score": 0.7160601046116493
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:61085:62126",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 61085,
+          "end": 62126,
+          "score": 0.7150320544547942
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:56922:57936",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 56922,
+          "end": 57936,
+          "score": 0.714061132349652
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:25024:26079",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 25024,
+          "end": 26079,
+          "score": 0.702502288858966
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:21574:22688",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 21574,
+          "end": 22688,
+          "score": 0.6006148651656177
+        }
+      ]
+    },
+    {
+      "query_id": "Q01",
+      "method": "word_and_char_features",
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "results": [
+        {
+          "passage_id": "sc-796c056cd27c4167:23315:24393",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 23315,
+          "end": 24393,
+          "score": 0.9977086008692635
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:60201:61287",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 60201,
+          "end": 61287,
+          "score": 0.9974621840295582
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:28326:29384",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 28326,
+          "end": 29384,
+          "score": 0.9797655583523718
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:29182:30251",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 29182,
+          "end": 30251,
+          "score": 0.9772800104221357
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:8330:9426",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 8330,
+          "end": 9426,
+          "score": 0.9743677493027639
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:86913:87939",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 86913,
+          "end": 87939,
+          "score": 0.9641785243486032
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:5891:6899",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 5891,
+          "end": 6899,
+          "score": 0.9563903447484454
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:65238:66322",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 65238,
+          "end": 66322,
+          "score": 0.9509162851271613
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:80129:81150",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 80129,
+          "end": 81150,
+          "score": 0.9497317069812639
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:59402:60416",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 59402,
+          "end": 60416,
+          "score": 0.9289181827335752
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:10094:11089",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 10094,
+          "end": 11089,
+          "score": 0.9260708540011353
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:56922:57936",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 56922,
+          "end": 57936,
+          "score": 0.9257994166793411
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:26694:27718",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 26694,
+          "end": 27718,
+          "score": 0.9245565330644816
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:11744:12778",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 11744,
+          "end": 12778,
+          "score": 0.9242284139468914
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:7505:8551",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 7505,
+          "end": 8551,
+          "score": 0.9145677676774482
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:10926:11941",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 10926,
+          "end": 11941,
+          "score": 0.8907526103359457
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:61085:62126",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 61085,
+          "end": 62126,
+          "score": 0.884847814490407
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:21574:22688",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 21574,
+          "end": 22688,
+          "score": 0.8644686671596283
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:6698:7687",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 6698,
+          "end": 7687,
+          "score": 0.8507804785061736
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:25024:26079",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 25024,
+          "end": 26079,
+          "score": 0.8482000842988981
+        }
+      ]
+    },
+    {
+      "query_id": "Q02",
+      "method": "hybrid",
+      "recall@5": 0.0,
+      "mrr@5": 0,
+      "results": [
+        {
+          "passage_id": "sc-796c056cd27c4167:24202:25234",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 24202,
+          "end": 25234,
+          "score": 0.032018442622950824
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:80945:81982",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 80945,
+          "end": 81982,
+          "score": 0.032018442622950824
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:10897:11937",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 10897,
+          "end": 11937,
+          "score": 0.03200204813108039
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:57720:58767",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 57720,
+          "end": 58767,
+          "score": 0.0315136476426799
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:56922:57936",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 56922,
+          "end": 57936,
+          "score": 0.030536130536130537
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:80129:81150",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 80129,
+          "end": 81150,
+          "score": 0.029857397504456328
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:60201:61287",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 60201,
+          "end": 61287,
+          "score": 0.029418126757516764
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:86913:87939",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 86913,
+          "end": 87939,
+          "score": 0.029386529386529386
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:62724:63765",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 62724,
+          "end": 63765,
+          "score": 0.028438886647841874
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:11714:12770",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 11714,
+          "end": 12770,
+          "score": 0.02803921568627451
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:20813:21784",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 20813,
+          "end": 21784,
+          "score": 0.027984344422700584
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:23315:24393",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 23315,
+          "end": 24393,
+          "score": 0.027272727272727275
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:14315:15304",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 14315,
+          "end": 15304,
+          "score": 0.026709401709401708
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:15118:16133",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 15118,
+          "end": 16133,
+          "score": 0.02658450704225352
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:5891:6899",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 5891,
+          "end": 6899,
+          "score": 0.025679012345679014
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:10104:11135",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 10104,
+          "end": 11135,
+          "score": 0.025353016688061617
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:56101:57123",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 56101,
+          "end": 57123,
+          "score": 0.025062266500622665
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:7633:8674",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 7633,
+          "end": 8674,
+          "score": 0.02485334979932078
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:21574:22688",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 21574,
+          "end": 22688,
+          "score": 0.02478580171358629
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:30054:31095",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 30054,
+          "end": 31095,
+          "score": 0.0246415770609319
+        }
+      ]
+    },
+    {
+      "query_id": "Q02",
+      "method": "word_features",
+      "recall@5": 0.0,
+      "mrr@5": 0,
+      "results": [
+        {
+          "passage_id": "sc-796c056cd27c4167:20813:21784",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 20813,
+          "end": 21784,
+          "score": 0.9785000406724943
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:57720:58767",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 57720,
+          "end": 58767,
+          "score": 0.9691259602738745
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:30054:31095",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 30054,
+          "end": 31095,
+          "score": 0.9618725160236508
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:10897:11937",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 10897,
+          "end": 11937,
+          "score": 0.9547629000339858
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:11714:12770",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 11714,
+          "end": 12770,
+          "score": 0.9484417517933235
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:62724:63765",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 62724,
+          "end": 63765,
+          "score": 0.9298559536392019
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:80945:81982",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 80945,
+          "end": 81982,
+          "score": 0.9264544297548302
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:5891:6899",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 5891,
+          "end": 6899,
+          "score": 0.9230289939731998
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:24202:25234",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 24202,
+          "end": 25234,
+          "score": 0.8976966491219067
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:7633:8674",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 7633,
+          "end": 8674,
+          "score": 0.8906153869027353
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:14315:15304",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 14315,
+          "end": 15304,
+          "score": 0.8895603269147296
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:21574:22688",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 21574,
+          "end": 22688,
+          "score": 0.8831501599539043
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:10104:11135",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 10104,
+          "end": 11135,
+          "score": 0.8803888533107302
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:56922:57936",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 56922,
+          "end": 57936,
+          "score": 0.8751710655476931
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:80129:81150",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 80129,
+          "end": 81150,
+          "score": 0.8643279379368326
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:23315:24393",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 23315,
+          "end": 24393,
+          "score": 0.8609270862357684
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:86913:87939",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 86913,
+          "end": 87939,
+          "score": 0.8467654621626097
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:60201:61287",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 60201,
+          "end": 61287,
+          "score": 0.8462841968759008
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:56101:57123",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 56101,
+          "end": 57123,
+          "score": 0.7760845470514038
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:15118:16133",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 15118,
+          "end": 16133,
+          "score": 0.6623114935653357
+        }
+      ]
+    },
+    {
+      "query_id": "Q02",
+      "method": "word_and_char_features",
+      "recall@5": 0.0,
+      "mrr@5": 0,
+      "results": [
+        {
+          "passage_id": "sc-26aa2adfaf277f30:11714:12770",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 11714,
+          "end": 12770,
+          "score": 0.9934556294265116
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:20813:21784",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 20813,
+          "end": 21784,
+          "score": 0.9930173100341049
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:57720:58767",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 57720,
+          "end": 58767,
+          "score": 0.9925082776937068
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:10897:11937",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 10897,
+          "end": 11937,
+          "score": 0.989798202430301
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:62724:63765",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 62724,
+          "end": 63765,
+          "score": 0.9886851397176379
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:30054:31095",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 30054,
+          "end": 31095,
+          "score": 0.9880426205426401
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:5891:6899",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 5891,
+          "end": 6899,
+          "score": 0.9842151883265715
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:80945:81982",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 80945,
+          "end": 81982,
+          "score": 0.9779664570502619
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:24202:25234",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 24202,
+          "end": 25234,
+          "score": 0.9749843672864986
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:80129:81150",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 80129,
+          "end": 81150,
+          "score": 0.9730763876332781
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:10104:11135",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 10104,
+          "end": 11135,
+          "score": 0.968210638704236
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:56922:57936",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 56922,
+          "end": 57936,
+          "score": 0.9632608177229655
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:86913:87939",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 86913,
+          "end": 87939,
+          "score": 0.9610378154539931
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:60201:61287",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 60201,
+          "end": 61287,
+          "score": 0.9600845855947685
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:7633:8674",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 7633,
+          "end": 8674,
+          "score": 0.9591621143068371
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:21574:22688",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 21574,
+          "end": 22688,
+          "score": 0.9559805124801033
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:14315:15304",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 14315,
+          "end": 15304,
+          "score": 0.9530583325243401
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:23315:24393",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 23315,
+          "end": 24393,
+          "score": 0.9494380923597263
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:15118:16133",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 15118,
+          "end": 16133,
+          "score": 0.9389798330394984
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:56101:57123",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 56101,
+          "end": 57123,
+          "score": 0.9162541254907663
+        }
+      ]
+    },
+    {
+      "query_id": "Q03",
+      "method": "hybrid",
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "results": [
+        {
+          "passage_id": "sc-2438a5933b0f5db1:85188:86252",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 85188,
+          "end": 86252,
+          "score": 0.032266458495966696
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:86055:87134",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 86055,
+          "end": 87134,
+          "score": 0.03225806451612903
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:54356:55435",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 54356,
+          "end": 55435,
+          "score": 0.030330882352941176
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:58570:59597",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 58570,
+          "end": 59597,
+          "score": 0.030303030303030304
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:11714:12770",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 11714,
+          "end": 12770,
+          "score": 0.029850746268656716
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:79293:80348",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 79293,
+          "end": 80348,
+          "score": 0.02788769549651404
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:62724:63765",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 62724,
+          "end": 63765,
+          "score": 0.02782608695652174
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:15931:16973",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 15931,
+          "end": 16973,
+          "score": 0.027799227799227798
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:89453:90520",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 89453,
+          "end": 90520,
+          "score": 0.027526395173453996
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:86913:87939",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 86913,
+          "end": 87939,
+          "score": 0.02701252236135957
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:94494:95528",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 94494,
+          "end": 95528,
+          "score": 0.026856524873828405
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:48498:49521",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 48498,
+          "end": 49521,
+          "score": 0.026742734890354787
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:57720:58767",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 57720,
+          "end": 58767,
+          "score": 0.026144907723855092
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:55254:56330",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 55254,
+          "end": 56330,
+          "score": 0.025676937441643323
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:83507:84528",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 83507,
+          "end": 84528,
+          "score": 0.025481764612199396
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:87737:88792",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 87737,
+          "end": 88792,
+          "score": 0.025278219395866455
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:88592:89657",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 88592,
+          "end": 89657,
+          "score": 0.025
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:81800:82842",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 81800,
+          "end": 82842,
+          "score": 0.024934585193166076
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:45908:46999",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 45908,
+          "end": 46999,
+          "score": 0.024706420619185605
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:84339:85400",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 84339,
+          "end": 85400,
+          "score": 0.024634009009009007
+        }
+      ]
+    },
+    {
+      "query_id": "Q03",
+      "method": "word_features",
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "results": [
+        {
+          "passage_id": "sc-2438a5933b0f5db1:85188:86252",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 85188,
+          "end": 86252,
+          "score": 0.9950443465441354
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:54356:55435",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 54356,
+          "end": 55435,
+          "score": 0.9900285347426421
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:58570:59597",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 58570,
+          "end": 59597,
+          "score": 0.9216125601394919
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:55254:56330",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 55254,
+          "end": 56330,
+          "score": 0.9089393862666494
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:89453:90520",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 89453,
+          "end": 90520,
+          "score": 0.9064463166585511
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:86055:87134",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 86055,
+          "end": 87134,
+          "score": 0.9030836697152518
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:11714:12770",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 11714,
+          "end": 12770,
+          "score": 0.8598214004148393
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:86913:87939",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 86913,
+          "end": 87939,
+          "score": 0.7513937076093922
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:94494:95528",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 94494,
+          "end": 95528,
+          "score": 0.6745062632757386
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:15931:16973",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 15931,
+          "end": 16973,
+          "score": 0.5666317389328903
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:83507:84528",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 83507,
+          "end": 84528,
+          "score": 0.5321562866811365
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:62724:63765",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 62724,
+          "end": 63765,
+          "score": 0.4714943152660227
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:79293:80348",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 79293,
+          "end": 80348,
+          "score": 0.4513504193425796
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:81800:82842",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 81800,
+          "end": 82842,
+          "score": 0.4295482756914403
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:48498:49521",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 48498,
+          "end": 49521,
+          "score": 0.4278618654579962
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:45908:46999",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 45908,
+          "end": 46999,
+          "score": 0.4207152401705979
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:84339:85400",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 84339,
+          "end": 85400,
+          "score": 0.3900731882884048
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:87737:88792",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 87737,
+          "end": 88792,
+          "score": 0.3659656970023015
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:88592:89657",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 88592,
+          "end": 89657,
+          "score": 0.3526929274599741
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:57720:58767",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 57720,
+          "end": 58767,
+          "score": 0.26707263098883033
+        }
+      ]
+    },
+    {
+      "query_id": "Q03",
+      "method": "word_and_char_features",
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "results": [
+        {
+          "passage_id": "sc-2438a5933b0f5db1:85188:86252",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 85188,
+          "end": 86252,
+          "score": 0.997996778733685
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:54356:55435",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 54356,
+          "end": 55435,
+          "score": 0.9972787383002414
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:58570:59597",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 58570,
+          "end": 59597,
+          "score": 0.9871209363451351
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:89453:90520",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 89453,
+          "end": 90520,
+          "score": 0.9822883758141607
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:55254:56330",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 55254,
+          "end": 56330,
+          "score": 0.9769154328304417
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:86055:87134",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 86055,
+          "end": 87134,
+          "score": 0.9746857501713847
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:94494:95528",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 94494,
+          "end": 95528,
+          "score": 0.9354581759616687
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:86913:87939",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 86913,
+          "end": 87939,
+          "score": 0.9165335910095345
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:11714:12770",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 11714,
+          "end": 12770,
+          "score": 0.884576795314617
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:88592:89657",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 88592,
+          "end": 89657,
+          "score": 0.8785538866532727
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:45908:46999",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 45908,
+          "end": 46999,
+          "score": 0.8281764607680304
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:48498:49521",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 48498,
+          "end": 49521,
+          "score": 0.807018496390246
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:83507:84528",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 83507,
+          "end": 84528,
+          "score": 0.7946309510560137
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:57720:58767",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 57720,
+          "end": 58767,
+          "score": 0.7742602185873462
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:62724:63765",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 62724,
+          "end": 63765,
+          "score": 0.7555898463606626
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:79293:80348",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 79293,
+          "end": 80348,
+          "score": 0.7373133509295801
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:15931:16973",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 15931,
+          "end": 16973,
+          "score": 0.7329538531573294
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:81800:82842",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 81800,
+          "end": 82842,
+          "score": 0.6842596869393549
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:87737:88792",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 87737,
+          "end": 88792,
+          "score": 0.6275158067779211
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:84339:85400",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 84339,
+          "end": 85400,
+          "score": 0.5603960988945713
+        }
+      ]
+    },
+    {
+      "query_id": "Q04",
+      "method": "hybrid",
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "results": [
+        {
+          "passage_id": "sc-efbf193a24e75f12:14433:15505",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 14433,
+          "end": 15505,
+          "score": 0.03278688524590164
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:48804:49910",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 48804,
+          "end": 49910,
+          "score": 0.0315136476426799
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:45355:46414",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 45355,
+          "end": 46414,
+          "score": 0.03149801587301587
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:61151:62245",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 61151,
+          "end": 62245,
+          "score": 0.03021353930031804
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:44561:45549",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 44561,
+          "end": 45549,
+          "score": 0.029211087420042643
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:12674:13742",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 12674,
+          "end": 13742,
+          "score": 0.029030910609857977
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:10949:12026",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 10949,
+          "end": 12026,
+          "score": 0.027417840375586856
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:5937:6927",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 5937,
+          "end": 6927,
+          "score": 0.02715098147128967
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:9239:10295",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 9239,
+          "end": 10295,
+          "score": 0.02668564312399929
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:5083:6130",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 5083,
+          "end": 6130,
+          "score": 0.026470588235294117
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:30508:31567",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 30508,
+          "end": 31567,
+          "score": 0.026021080368906456
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:13539:14649",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 13539,
+          "end": 14649,
+          "score": 0.025937081659973226
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:14844:15892",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 14844,
+          "end": 15892,
+          "score": 0.02512945476698142
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:6736:7757",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 6736,
+          "end": 7757,
+          "score": 0.024313186813186814
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:60269:61385",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 60269,
+          "end": 61385,
+          "score": 0.024224945926459983
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:47942:49012",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 47942,
+          "end": 49012,
+          "score": 0.024039829302987197
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:43686:44746",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 43686,
+          "end": 44746,
+          "score": 0.023959827833572454
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:7550:8591",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 7550,
+          "end": 8591,
+          "score": 0.0236985236985237
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:902:2020",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 902,
+          "end": 2020,
+          "score": 0.023558758314855877
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:35906:37036",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 35906,
+          "end": 37036,
+          "score": 0.023255813953488372
+        }
+      ]
+    },
+    {
+      "query_id": "Q04",
+      "method": "word_features",
+      "recall@5": 1.0,
+      "mrr@5": 0.3333333333333333,
+      "results": [
+        {
+          "passage_id": "sc-efbf193a24e75f12:12674:13742",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 12674,
+          "end": 13742,
+          "score": 0.965966723135436
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:48804:49910",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 48804,
+          "end": 49910,
+          "score": 0.9266035764983173
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:14433:15505",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 14433,
+          "end": 15505,
+          "score": 0.9064110823680099
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:6736:7757",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 6736,
+          "end": 7757,
+          "score": 0.846048857506265
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:9239:10295",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 9239,
+          "end": 10295,
+          "score": 0.7729988512641217
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:44561:45549",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 44561,
+          "end": 45549,
+          "score": 0.729380453385803
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:5937:6927",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 5937,
+          "end": 6927,
+          "score": 0.7019895770922515
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:60269:61385",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 60269,
+          "end": 61385,
+          "score": 0.6834716076260287
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:45355:46414",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 45355,
+          "end": 46414,
+          "score": 0.6811797589579152
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:47942:49012",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 47942,
+          "end": 49012,
+          "score": 0.6763852649402978
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:13539:14649",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 13539,
+          "end": 14649,
+          "score": 0.6489277977464615
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:5083:6130",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 5083,
+          "end": 6130,
+          "score": 0.6413934375578662
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:61151:62245",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 61151,
+          "end": 62245,
+          "score": 0.6399060488898385
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:902:2020",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 902,
+          "end": 2020,
+          "score": 0.49481409532704446
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:43686:44746",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 43686,
+          "end": 44746,
+          "score": 0.45574136903672985
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:30508:31567",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 30508,
+          "end": 31567,
+          "score": 0.4078027405305069
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:7550:8591",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 7550,
+          "end": 8591,
+          "score": 0.3639920299046305
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:10949:12026",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 10949,
+          "end": 12026,
+          "score": 0.31178087069389565
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:35906:37036",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 35906,
+          "end": 37036,
+          "score": 0.29863558273504914
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:14844:15892",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 14844,
+          "end": 15892,
+          "score": 0.15853802252909022
+        }
+      ]
+    },
+    {
+      "query_id": "Q04",
+      "method": "word_and_char_features",
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "results": [
+        {
+          "passage_id": "sc-efbf193a24e75f12:14433:15505",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 14433,
+          "end": 15505,
+          "score": 0.9864237032545414
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:12674:13742",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 12674,
+          "end": 13742,
+          "score": 0.9838350416302869
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:48804:49910",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 48804,
+          "end": 49910,
+          "score": 0.9804626040934287
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:9239:10295",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 9239,
+          "end": 10295,
+          "score": 0.9262566853067545
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:6736:7757",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 6736,
+          "end": 7757,
+          "score": 0.915621160847094
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:45355:46414",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 45355,
+          "end": 46414,
+          "score": 0.8982305793661891
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:47942:49012",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 47942,
+          "end": 49012,
+          "score": 0.8868257150670094
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:5937:6927",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 5937,
+          "end": 6927,
+          "score": 0.8408018779657984
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:61151:62245",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 61151,
+          "end": 62245,
+          "score": 0.8288998793536906
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:10949:12026",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 10949,
+          "end": 12026,
+          "score": 0.8206247097373717
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:5083:6130",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 5083,
+          "end": 6130,
+          "score": 0.809892873375122
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:44561:45549",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 44561,
+          "end": 45549,
+          "score": 0.8028016585965335
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:60269:61385",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 60269,
+          "end": 61385,
+          "score": 0.7951603441251117
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:13539:14649",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 13539,
+          "end": 14649,
+          "score": 0.7630567986081417
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:902:2020",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 902,
+          "end": 2020,
+          "score": 0.7132427466161751
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:30508:31567",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 30508,
+          "end": 31567,
+          "score": 0.6845649726190595
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:43686:44746",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 43686,
+          "end": 44746,
+          "score": 0.6800827232507758
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:35906:37036",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 35906,
+          "end": 37036,
+          "score": 0.5464567062649139
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:7550:8591",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 7550,
+          "end": 8591,
+          "score": 0.4181325707447755
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:14844:15892",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 14844,
+          "end": 15892,
+          "score": 0.401562901336962
+        }
+      ]
+    },
+    {
+      "query_id": "Q05",
+      "method": "hybrid",
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "results": [
+        {
+          "passage_id": "sc-4c4284c9c3e39208:7747:8719",
+          "document_id": "sc-4c4284c9c3e39208",
+          "start": 7747,
+          "end": 8719,
+          "score": 0.03252247488101534
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:18210:19220",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 18210,
+          "end": 19220,
+          "score": 0.03252247488101534
+        },
+        {
+          "passage_id": "sc-4c4284c9c3e39208:1902:2911",
+          "document_id": "sc-4c4284c9c3e39208",
+          "start": 1902,
+          "end": 2911,
+          "score": 0.03149801587301587
+        },
+        {
+          "passage_id": "sc-4c4284c9c3e39208:6131:7176",
+          "document_id": "sc-4c4284c9c3e39208",
+          "start": 6131,
+          "end": 7176,
+          "score": 0.03125763125763126
+        },
+        {
+          "passage_id": "sc-4c4284c9c3e39208:6988:7928",
+          "document_id": "sc-4c4284c9c3e39208",
+          "start": 6988,
+          "end": 7928,
+          "score": 0.03055037313432836
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:15706:16738",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 15706,
+          "end": 16738,
+          "score": 0.029857397504456328
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:19001:20094",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 19001,
+          "end": 20094,
+          "score": 0.028850145288501453
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:16524:17579",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 16524,
+          "end": 17579,
+          "score": 0.027579737335834898
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:23208:24271",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 23208,
+          "end": 24271,
+          "score": 0.027364110201042444
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:17375:18422",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 17375,
+          "end": 18422,
+          "score": 0.027242401779095628
+        },
+        {
+          "passage_id": "sc-8dc1834aef48911f:26759:27804",
+          "document_id": "sc-8dc1834aef48911f",
+          "start": 26759,
+          "end": 27804,
+          "score": 0.027212143650499815
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:12938:13964",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 12938,
+          "end": 13964,
+          "score": 0.02667140825035562
+        },
+        {
+          "passage_id": "sc-4c4284c9c3e39208:1016:2112",
+          "document_id": "sc-4c4284c9c3e39208",
+          "start": 1016,
+          "end": 2112,
+          "score": 0.026397515527950312
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:20640:21690",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 20640,
+          "end": 21690,
+          "score": 0.02532051282051282
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:14844:15892",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 14844,
+          "end": 15892,
+          "score": 0.025098039215686277
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:13113:14183",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 13113,
+          "end": 14183,
+          "score": 0.02369989165763814
+        },
+        {
+          "passage_id": "sc-71a194b827fe7b96:26689:27877",
+          "document_id": "sc-71a194b827fe7b96",
+          "start": 26689,
+          "end": 27877,
+          "score": 0.02332285115303983
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:8760:9755",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 8760,
+          "end": 9755,
+          "score": 0.023088023088023088
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:12045:13131",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 12045,
+          "end": 13131,
+          "score": 0.022832722832722835
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:13778:14797",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 13778,
+          "end": 14797,
+          "score": 0.02224666911135558
+        }
+      ]
+    },
+    {
+      "query_id": "Q05",
+      "method": "word_features",
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "results": [
+        {
+          "passage_id": "sc-4c4284c9c3e39208:7747:8719",
+          "document_id": "sc-4c4284c9c3e39208",
+          "start": 7747,
+          "end": 8719,
+          "score": 0.9940348549099586
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:18210:19220",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 18210,
+          "end": 19220,
+          "score": 0.9895467392017655
+        },
+        {
+          "passage_id": "sc-4c4284c9c3e39208:1902:2911",
+          "document_id": "sc-4c4284c9c3e39208",
+          "start": 1902,
+          "end": 2911,
+          "score": 0.9470005696487341
+        },
+        {
+          "passage_id": "sc-4c4284c9c3e39208:6131:7176",
+          "document_id": "sc-4c4284c9c3e39208",
+          "start": 6131,
+          "end": 7176,
+          "score": 0.9304230898926954
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:23208:24271",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 23208,
+          "end": 24271,
+          "score": 0.9169733662300227
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:12938:13964",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 12938,
+          "end": 13964,
+          "score": 0.8740560180681707
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:19001:20094",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 19001,
+          "end": 20094,
+          "score": 0.8540105398808514
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:15706:16738",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 15706,
+          "end": 16738,
+          "score": 0.8436397065022256
+        },
+        {
+          "passage_id": "sc-4c4284c9c3e39208:6988:7928",
+          "document_id": "sc-4c4284c9c3e39208",
+          "start": 6988,
+          "end": 7928,
+          "score": 0.8181060692275343
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:16524:17579",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 16524,
+          "end": 17579,
+          "score": 0.7634482632418141
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:12045:13131",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 12045,
+          "end": 13131,
+          "score": 0.716874841930494
+        },
+        {
+          "passage_id": "sc-4c4284c9c3e39208:1016:2112",
+          "document_id": "sc-4c4284c9c3e39208",
+          "start": 1016,
+          "end": 2112,
+          "score": 0.6560365974536206
+        },
+        {
+          "passage_id": "sc-8dc1834aef48911f:26759:27804",
+          "document_id": "sc-8dc1834aef48911f",
+          "start": 26759,
+          "end": 27804,
+          "score": 0.6494824047930252
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:13113:14183",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 13113,
+          "end": 14183,
+          "score": 0.5702658662354286
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:14844:15892",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 14844,
+          "end": 15892,
+          "score": 0.5523078126219978
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:17375:18422",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 17375,
+          "end": 18422,
+          "score": 0.5408754158655057
+        },
+        {
+          "passage_id": "sc-71a194b827fe7b96:26689:27877",
+          "document_id": "sc-71a194b827fe7b96",
+          "start": 26689,
+          "end": 27877,
+          "score": 0.38996695937847947
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:8760:9755",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 8760,
+          "end": 9755,
+          "score": 0.38867678507068665
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:13778:14797",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 13778,
+          "end": 14797,
+          "score": 0.3725686427618627
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:20640:21690",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 20640,
+          "end": 21690,
+          "score": 0.18533185216662815
+        }
+      ]
+    },
+    {
+      "query_id": "Q05",
+      "method": "word_and_char_features",
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "results": [
+        {
+          "passage_id": "sc-4c4284c9c3e39208:7747:8719",
+          "document_id": "sc-4c4284c9c3e39208",
+          "start": 7747,
+          "end": 8719,
+          "score": 0.9988008615821298
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:18210:19220",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 18210,
+          "end": 19220,
+          "score": 0.9960132201143982
+        },
+        {
+          "passage_id": "sc-4c4284c9c3e39208:1902:2911",
+          "document_id": "sc-4c4284c9c3e39208",
+          "start": 1902,
+          "end": 2911,
+          "score": 0.9875547990104593
+        },
+        {
+          "passage_id": "sc-4c4284c9c3e39208:6131:7176",
+          "document_id": "sc-4c4284c9c3e39208",
+          "start": 6131,
+          "end": 7176,
+          "score": 0.9785287389338185
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:23208:24271",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 23208,
+          "end": 24271,
+          "score": 0.970903963782106
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:19001:20094",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 19001,
+          "end": 20094,
+          "score": 0.9670588578401338
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:15706:16738",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 15706,
+          "end": 16738,
+          "score": 0.9592487285978859
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:12938:13964",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 12938,
+          "end": 13964,
+          "score": 0.9526038029183113
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:16524:17579",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 16524,
+          "end": 17579,
+          "score": 0.9401348473253338
+        },
+        {
+          "passage_id": "sc-8dc1834aef48911f:26759:27804",
+          "document_id": "sc-8dc1834aef48911f",
+          "start": 26759,
+          "end": 27804,
+          "score": 0.9139842468341848
+        },
+        {
+          "passage_id": "sc-4c4284c9c3e39208:1016:2112",
+          "document_id": "sc-4c4284c9c3e39208",
+          "start": 1016,
+          "end": 2112,
+          "score": 0.9104637103954343
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:13113:14183",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 13113,
+          "end": 14183,
+          "score": 0.8939696582417532
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:12045:13131",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 12045,
+          "end": 13131,
+          "score": 0.8929348530920397
+        },
+        {
+          "passage_id": "sc-4c4284c9c3e39208:6988:7928",
+          "document_id": "sc-4c4284c9c3e39208",
+          "start": 6988,
+          "end": 7928,
+          "score": 0.8897964520415254
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:17375:18422",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 17375,
+          "end": 18422,
+          "score": 0.8061437561975232
+        },
+        {
+          "passage_id": "sc-71a194b827fe7b96:26689:27877",
+          "document_id": "sc-71a194b827fe7b96",
+          "start": 26689,
+          "end": 27877,
+          "score": 0.7955772539936029
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:8760:9755",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 8760,
+          "end": 9755,
+          "score": 0.7816957551377282
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:14844:15892",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 14844,
+          "end": 15892,
+          "score": 0.7784346072968644
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:13778:14797",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 13778,
+          "end": 14797,
+          "score": 0.7375506970265578
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:20640:21690",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 20640,
+          "end": 21690,
+          "score": 0.6055271118704524
+        }
+      ]
+    },
+    {
+      "query_id": "Q06",
+      "method": "hybrid",
+      "recall@5": 0.0,
+      "mrr@5": 0,
+      "results": [
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:48325:49394",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 48325,
+          "end": 49394,
+          "score": 0.03131881575727918
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:36604:37718",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 36604,
+          "end": 37718,
+          "score": 0.030886196246139225
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:47402:48517",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 47402,
+          "end": 48517,
+          "score": 0.030834914611005692
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:53510:54577",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 53510,
+          "end": 54577,
+          "score": 0.030798389007344232
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:50986:52008",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 50986,
+          "end": 52008,
+          "score": 0.030776515151515152
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:45631:46717",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 45631,
+          "end": 46717,
+          "score": 0.0304147465437788
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:51813:52819",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 51813,
+          "end": 52819,
+          "score": 0.028309409888357256
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:29518:30609",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 29518,
+          "end": 30609,
+          "score": 0.027417840375586856
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:55197:56123",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 55197,
+          "end": 56123,
+          "score": 0.027364110201042444
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:6288:7334",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 6288,
+          "end": 7334,
+          "score": 0.026878868258178604
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:22695:23801",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 22695,
+          "end": 23801,
+          "score": 0.0265113137453563
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:3714:4798",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 3714,
+          "end": 4798,
+          "score": 0.024562989752863168
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:12468:13589",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 12468,
+          "end": 13589,
+          "score": 0.024451318309029312
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:46513:47620",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 46513,
+          "end": 47620,
+          "score": 0.02375508130081301
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:54354:55408",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 54354,
+          "end": 55408,
+          "score": 0.02340736800106397
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:4581:5698",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 4581,
+          "end": 5698,
+          "score": 0.023215244229736982
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:2770:3915",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 2770,
+          "end": 3915,
+          "score": 0.023088023088023088
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:13381:14420",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 13381,
+          "end": 14420,
+          "score": 0.02286386203292396
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:50022:51187",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 50022,
+          "end": 51187,
+          "score": 0.02261904761904762
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:49180:50253",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 49180,
+          "end": 50253,
+          "score": 0.021996021996022
+        }
+      ]
+    },
+    {
+      "query_id": "Q06",
+      "method": "word_features",
+      "recall@5": 0.0,
+      "mrr@5": 0,
+      "results": [
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:48325:49394",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 48325,
+          "end": 49394,
+          "score": 0.9552866420086679
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:47402:48517",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 47402,
+          "end": 48517,
+          "score": 0.9501285178541629
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:22695:23801",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 22695,
+          "end": 23801,
+          "score": 0.8927117183828677
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:50986:52008",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 50986,
+          "end": 52008,
+          "score": 0.8673540300039363
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:51813:52819",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 51813,
+          "end": 52819,
+          "score": 0.8149197647192092
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:53510:54577",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 53510,
+          "end": 54577,
+          "score": 0.7752170253234861
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:13381:14420",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 13381,
+          "end": 14420,
+          "score": 0.7708803754916823
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:54354:55408",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 54354,
+          "end": 55408,
+          "score": 0.7061210856820914
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:4581:5698",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 4581,
+          "end": 5698,
+          "score": 0.6834927084377503
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:3714:4798",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 3714,
+          "end": 4798,
+          "score": 0.6095423141409742
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:6288:7334",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 6288,
+          "end": 7334,
+          "score": 0.5268389982671371
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:45631:46717",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 45631,
+          "end": 46717,
+          "score": 0.47308221565487174
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:2770:3915",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 2770,
+          "end": 3915,
+          "score": 0.4389869536998385
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:55197:56123",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 55197,
+          "end": 56123,
+          "score": 0.3806570111191313
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:12468:13589",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 12468,
+          "end": 13589,
+          "score": 0.25928606217661715
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:49180:50253",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 49180,
+          "end": 50253,
+          "score": 0.25914081556205515
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:36604:37718",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 36604,
+          "end": 37718,
+          "score": 0.2226400313090401
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:29518:30609",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 29518,
+          "end": 30609,
+          "score": 0.1999185198008236
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:50022:51187",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 50022,
+          "end": 51187,
+          "score": 0.10759140971349307
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:46513:47620",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 46513,
+          "end": 47620,
+          "score": 0.09021934863510578
+        }
+      ]
+    },
+    {
+      "query_id": "Q06",
+      "method": "word_and_char_features",
+      "recall@5": 0.0,
+      "mrr@5": 0,
+      "results": [
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:48325:49394",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 48325,
+          "end": 49394,
+          "score": 0.9878513296030499
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:47402:48517",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 47402,
+          "end": 48517,
+          "score": 0.9790347836329831
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:50986:52008",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 50986,
+          "end": 52008,
+          "score": 0.9537780607136772
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:22695:23801",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 22695,
+          "end": 23801,
+          "score": 0.9416634977365517
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:51813:52819",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 51813,
+          "end": 52819,
+          "score": 0.9223103007793301
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:13381:14420",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 13381,
+          "end": 14420,
+          "score": 0.8962537068265183
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:53510:54577",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 53510,
+          "end": 54577,
+          "score": 0.879231781847829
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:4581:5698",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 4581,
+          "end": 5698,
+          "score": 0.8531884582868638
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:54354:55408",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 54354,
+          "end": 55408,
+          "score": 0.8368113720814716
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:45631:46717",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 45631,
+          "end": 46717,
+          "score": 0.8341845678808345
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:6288:7334",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 6288,
+          "end": 7334,
+          "score": 0.8231110723931789
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:3714:4798",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 3714,
+          "end": 4798,
+          "score": 0.8031216672029898
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:55197:56123",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 55197,
+          "end": 56123,
+          "score": 0.7362326428713789
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:36604:37718",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 36604,
+          "end": 37718,
+          "score": 0.6210884808659176
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:2770:3915",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 2770,
+          "end": 3915,
+          "score": 0.604126771855437
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:12468:13589",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 12468,
+          "end": 13589,
+          "score": 0.5579505791730441
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:29518:30609",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 29518,
+          "end": 30609,
+          "score": 0.449937090383489
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:49180:50253",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 49180,
+          "end": 50253,
+          "score": 0.4194426687930745
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:50022:51187",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 50022,
+          "end": 51187,
+          "score": 0.41530888993416726
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:46513:47620",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 46513,
+          "end": 47620,
+          "score": 0.31991774176180365
+        }
+      ]
+    },
+    {
+      "query_id": "Q07",
+      "method": "hybrid",
+      "recall@5": 0.0,
+      "mrr@5": 0,
+      "results": [
+        {
+          "passage_id": "sc-8fcec41b4f558d04:877:1930",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 877,
+          "end": 1930,
+          "score": 0.03278688524590164
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:26764:27781",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 26764,
+          "end": 27781,
+          "score": 0.03200204813108039
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:20201:21234",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 20201,
+          "end": 21234,
+          "score": 0.030536130536130537
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:19388:20399",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 19388,
+          "end": 20399,
+          "score": 0.030117753623188408
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:61338:62387",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 61338,
+          "end": 62387,
+          "score": 0.030017921146953404
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:63018:64122",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 63018,
+          "end": 64122,
+          "score": 0.028790389395194696
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:20923:21992",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 20923,
+          "end": 21992,
+          "score": 0.028258706467661692
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:62159:63258",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 62159,
+          "end": 63258,
+          "score": 0.02819138376017471
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:53554:54648",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 53554,
+          "end": 54648,
+          "score": 0.027799227799227798
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:14820:15857",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 14820,
+          "end": 15857,
+          "score": 0.026234567901234566
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:27597:28633",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 27597,
+          "end": 28633,
+          "score": 0.026200135226504394
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:15053:16103",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 15053,
+          "end": 16103,
+          "score": 0.02582908163265306
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:0:1071",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 0,
+          "end": 1071,
+          "score": 0.025396825396825397
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:30973:32044",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 30973,
+          "end": 32044,
+          "score": 0.025320462098433298
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:58687:59779",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 58687,
+          "end": 59779,
+          "score": 0.023774930656452253
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:66532:67557",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 66532,
+          "end": 67557,
+          "score": 0.023676099747828524
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:65691:66731",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 65691,
+          "end": 66731,
+          "score": 0.023647238837112255
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:16753:17796",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 16753,
+          "end": 17796,
+          "score": 0.023151515151515152
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:28433:29506",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 28433,
+          "end": 29506,
+          "score": 0.023018203170874926
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:15892:16964",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 15892,
+          "end": 16964,
+          "score": 0.02285930790603688
+        }
+      ]
+    },
+    {
+      "query_id": "Q07",
+      "method": "word_features",
+      "recall@5": 0.0,
+      "mrr@5": 0,
+      "results": [
+        {
+          "passage_id": "sc-8fcec41b4f558d04:26764:27781",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 26764,
+          "end": 27781,
+          "score": 0.9901364972835403
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:877:1930",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 877,
+          "end": 1930,
+          "score": 0.9761187619299988
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:20201:21234",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 20201,
+          "end": 21234,
+          "score": 0.9361428728391019
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:58687:59779",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 58687,
+          "end": 59779,
+          "score": 0.9340591175587176
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:27597:28633",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 27597,
+          "end": 28633,
+          "score": 0.9197641768571266
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:19388:20399",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 19388,
+          "end": 20399,
+          "score": 0.8477316157869231
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:16753:17796",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 16753,
+          "end": 17796,
+          "score": 0.7769721975895287
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:0:1071",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 0,
+          "end": 1071,
+          "score": 0.7745988484707884
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:14820:15857",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 14820,
+          "end": 15857,
+          "score": 0.7224560036725802
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:15892:16964",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 15892,
+          "end": 16964,
+          "score": 0.6721663885418747
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:30973:32044",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 30973,
+          "end": 32044,
+          "score": 0.6269669949195739
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:61338:62387",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 61338,
+          "end": 62387,
+          "score": 0.5860902143252006
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:63018:64122",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 63018,
+          "end": 64122,
+          "score": 0.5534906185796008
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:62159:63258",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 62159,
+          "end": 63258,
+          "score": 0.532890843186181
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:66532:67557",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 66532,
+          "end": 67557,
+          "score": 0.3522990264806663
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:28433:29506",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 28433,
+          "end": 29506,
+          "score": 0.295904144530042
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:15053:16103",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 15053,
+          "end": 16103,
+          "score": 0.26723647947047496
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:65691:66731",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 65691,
+          "end": 66731,
+          "score": 0.2639047614102932
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:53554:54648",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 53554,
+          "end": 54648,
+          "score": 0.15487199944150498
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:20923:21992",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 20923,
+          "end": 21992,
+          "score": 0.10206725351917675
+        }
+      ]
+    },
+    {
+      "query_id": "Q07",
+      "method": "word_and_char_features",
+      "recall@5": 0.0,
+      "mrr@5": 0,
+      "results": [
+        {
+          "passage_id": "sc-8fcec41b4f558d04:26764:27781",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 26764,
+          "end": 27781,
+          "score": 0.9948880042416763
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:16753:17796",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 16753,
+          "end": 17796,
+          "score": 0.9698616294822942
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:877:1930",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 877,
+          "end": 1930,
+          "score": 0.968198258357909
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:20201:21234",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 20201,
+          "end": 21234,
+          "score": 0.9509878478240351
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:19388:20399",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 19388,
+          "end": 20399,
+          "score": 0.9382069914158802
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:58687:59779",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 58687,
+          "end": 59779,
+          "score": 0.9377340535513009
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:0:1071",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 0,
+          "end": 1071,
+          "score": 0.9355421911953303
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:27597:28633",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 27597,
+          "end": 28633,
+          "score": 0.8910142948430317
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:15892:16964",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 15892,
+          "end": 16964,
+          "score": 0.8813332584172585
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:30973:32044",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 30973,
+          "end": 32044,
+          "score": 0.7465457123968828
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:14820:15857",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 14820,
+          "end": 15857,
+          "score": 0.6255141279070251
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:61338:62387",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 61338,
+          "end": 62387,
+          "score": 0.6104632301320512
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:62159:63258",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 62159,
+          "end": 63258,
+          "score": 0.5168812637428185
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:15053:16103",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 15053,
+          "end": 16103,
+          "score": 0.3477918665284332
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:63018:64122",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 63018,
+          "end": 64122,
+          "score": 0.33183559190342093
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:66532:67557",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 66532,
+          "end": 67557,
+          "score": 0.3178904355272595
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:28433:29506",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 28433,
+          "end": 29506,
+          "score": 0.15942076463858013
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:65691:66731",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 65691,
+          "end": 66731,
+          "score": 0.14119857157509508
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:53554:54648",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 53554,
+          "end": 54648,
+          "score": 0.07187354430052885
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:20923:21992",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 20923,
+          "end": 21992,
+          "score": 0.040124373378742986
+        }
+      ]
+    },
+    {
+      "query_id": "Q08",
+      "method": "hybrid",
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "results": [
+        {
+          "passage_id": "sc-cda23a965265eca6:14569:15671",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 14569,
+          "end": 15671,
+          "score": 0.032266458495966696
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:17222:18303",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 17222,
+          "end": 18303,
+          "score": 0.032018442622950824
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:13716:14770",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 13716,
+          "end": 14770,
+          "score": 0.03055037313432836
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:20640:21690",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 20640,
+          "end": 21690,
+          "score": 0.03021353930031804
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:16341:17419",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 16341,
+          "end": 17419,
+          "score": 0.029957522915269395
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:15441:16557",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 15441,
+          "end": 16557,
+          "score": 0.029827662395050816
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:21471:22551",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 21471,
+          "end": 22551,
+          "score": 0.029273504273504274
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:18947:20015",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 18947,
+          "end": 20015,
+          "score": 0.02919863597612958
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:18092:19151",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 18092,
+          "end": 19151,
+          "score": 0.02862400327131466
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:10418:11421",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 10418,
+          "end": 11421,
+          "score": 0.028594771241830064
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:20389:21406",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 20389,
+          "end": 21406,
+          "score": 0.028484848484848488
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:15370:16405",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 15370,
+          "end": 16405,
+          "score": 0.026397515527950312
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:42212:43285",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 42212,
+          "end": 43285,
+          "score": 0.025693893735130847
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:30802:31822",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 30802,
+          "end": 31822,
+          "score": 0.025561706284597852
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:28215:29272",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 28215,
+          "end": 29272,
+          "score": 0.025503573749187783
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:22352:23390",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 22352,
+          "end": 23390,
+          "score": 0.02481203007518797
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:18725:19746",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 18725,
+          "end": 19746,
+          "score": 0.02426470588235294
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:43071:44086",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 43071,
+          "end": 44086,
+          "score": 0.02402745995423341
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:29067:30167",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 29067,
+          "end": 30167,
+          "score": 0.023959827833572454
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:11863:13003",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 11863,
+          "end": 13003,
+          "score": 0.023856578204404292
+        }
+      ]
+    },
+    {
+      "query_id": "Q08",
+      "method": "word_features",
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "results": [
+        {
+          "passage_id": "sc-cda23a965265eca6:14569:15671",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 14569,
+          "end": 15671,
+          "score": 0.9910443985272037
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:16341:17419",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 16341,
+          "end": 17419,
+          "score": 0.9127428407407292
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:15441:16557",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 15441,
+          "end": 16557,
+          "score": 0.9111147253835599
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:17222:18303",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 17222,
+          "end": 18303,
+          "score": 0.8483850785846847
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:10418:11421",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 10418,
+          "end": 11421,
+          "score": 0.8040533766031431
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:42212:43285",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 42212,
+          "end": 43285,
+          "score": 0.7990998254250758
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:30802:31822",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 30802,
+          "end": 31822,
+          "score": 0.7847371467374102
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:18725:19746",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 18725,
+          "end": 19746,
+          "score": 0.7775720013332417
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:29067:30167",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 29067,
+          "end": 30167,
+          "score": 0.7698182244639783
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:28215:29272",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 28215,
+          "end": 29272,
+          "score": 0.7189548931546907
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:20389:21406",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 20389,
+          "end": 21406,
+          "score": 0.6805074821037994
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:13716:14770",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 13716,
+          "end": 14770,
+          "score": 0.6065963995761615
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:43071:44086",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 43071,
+          "end": 44086,
+          "score": 0.5282436613311348
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:21471:22551",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 21471,
+          "end": 22551,
+          "score": 0.49430674733307617
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:18092:19151",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 18092,
+          "end": 19151,
+          "score": 0.49221220660857434
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:18947:20015",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 18947,
+          "end": 20015,
+          "score": 0.44721511864499836
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:20640:21690",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 20640,
+          "end": 21690,
+          "score": 0.4348549893728682
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:11863:13003",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 11863,
+          "end": 13003,
+          "score": 0.3618171521652023
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:15370:16405",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 15370,
+          "end": 16405,
+          "score": 0.3042936857326486
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:22352:23390",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 22352,
+          "end": 23390,
+          "score": 0.20276575706921368
+        }
+      ]
+    },
+    {
+      "query_id": "Q08",
+      "method": "word_and_char_features",
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "results": [
+        {
+          "passage_id": "sc-cda23a965265eca6:14569:15671",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 14569,
+          "end": 15671,
+          "score": 0.9983191967735816
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:16341:17419",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 16341,
+          "end": 17419,
+          "score": 0.9797719576137212
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:17222:18303",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 17222,
+          "end": 18303,
+          "score": 0.9748571976127145
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:10418:11421",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 10418,
+          "end": 11421,
+          "score": 0.9623258087848865
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:15441:16557",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 15441,
+          "end": 16557,
+          "score": 0.9596812999883937
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:42212:43285",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 42212,
+          "end": 43285,
+          "score": 0.957087813931268
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:18725:19746",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 18725,
+          "end": 19746,
+          "score": 0.9369030943853609
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:20389:21406",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 20389,
+          "end": 21406,
+          "score": 0.9270280388048971
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:30802:31822",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 30802,
+          "end": 31822,
+          "score": 0.9223864143264769
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:13716:14770",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 13716,
+          "end": 14770,
+          "score": 0.9159603124851918
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:21471:22551",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 21471,
+          "end": 22551,
+          "score": 0.9136657661263125
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:29067:30167",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 29067,
+          "end": 30167,
+          "score": 0.8711891154344158
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:28215:29272",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 28215,
+          "end": 29272,
+          "score": 0.865743187942692
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:18092:19151",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 18092,
+          "end": 19151,
+          "score": 0.8633107877134493
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:18947:20015",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 18947,
+          "end": 20015,
+          "score": 0.8503778257226239
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:20640:21690",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 20640,
+          "end": 21690,
+          "score": 0.8445478885593743
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:15370:16405",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 15370,
+          "end": 16405,
+          "score": 0.800332977835698
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:43071:44086",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 43071,
+          "end": 44086,
+          "score": 0.7304611328737717
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:22352:23390",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 22352,
+          "end": 23390,
+          "score": 0.7097190904517398
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:11863:13003",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 11863,
+          "end": 13003,
+          "score": 0.7071401824993251
+        }
+      ]
+    },
+    {
+      "query_id": "Q09",
+      "method": "hybrid",
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "results": [
+        {
+          "passage_id": "statute-contract-extract:11758:12801",
+          "document_id": "statute-contract-extract",
+          "start": 11758,
+          "end": 12801,
+          "score": 0.03278688524590164
+        },
+        {
+          "passage_id": "statute-contract-extract:1630:2699",
+          "document_id": "statute-contract-extract",
+          "start": 1630,
+          "end": 2699,
+          "score": 0.03225806451612903
+        },
+        {
+          "passage_id": "statute-contract-extract:12591:13616",
+          "document_id": "statute-contract-extract",
+          "start": 12591,
+          "end": 13616,
+          "score": 0.030798389007344232
+        },
+        {
+          "passage_id": "statute-contract-extract:8733:9650",
+          "document_id": "statute-contract-extract",
+          "start": 8733,
+          "end": 9650,
+          "score": 0.030776515151515152
+        },
+        {
+          "passage_id": "statute-contract-extract:14266:15242",
+          "document_id": "statute-contract-extract",
+          "start": 14266,
+          "end": 15242,
+          "score": 0.03076923076923077
+        },
+        {
+          "passage_id": "statute-contract-extract:2463:3599",
+          "document_id": "statute-contract-extract",
+          "start": 2463,
+          "end": 3599,
+          "score": 0.03036576949620428
+        },
+        {
+          "passage_id": "statute-contract-extract:15056:16138",
+          "document_id": "statute-contract-extract",
+          "start": 15056,
+          "end": 16138,
+          "score": 0.030330882352941176
+        },
+        {
+          "passage_id": "statute-contract-extract:8000:8911",
+          "document_id": "statute-contract-extract",
+          "start": 8000,
+          "end": 8911,
+          "score": 0.028991596638655463
+        },
+        {
+          "passage_id": "statute-contract-extract:13410:14447",
+          "document_id": "statute-contract-extract",
+          "start": 13410,
+          "end": 14447,
+          "score": 0.028850145288501453
+        },
+        {
+          "passage_id": "statute-contract-extract:3415:4382",
+          "document_id": "statute-contract-extract",
+          "start": 3415,
+          "end": 4382,
+          "score": 0.028169014084507043
+        },
+        {
+          "passage_id": "statute-contract-extract:4937:5889",
+          "document_id": "statute-contract-extract",
+          "start": 4937,
+          "end": 5889,
+          "score": 0.027912386121341344
+        },
+        {
+          "passage_id": "statute-contract-extract:4184:5103",
+          "document_id": "statute-contract-extract",
+          "start": 4184,
+          "end": 5103,
+          "score": 0.027799227799227798
+        },
+        {
+          "passage_id": "statute-contract-extract:6453:7431",
+          "document_id": "statute-contract-extract",
+          "start": 6453,
+          "end": 7431,
+          "score": 0.027479766610201392
+        },
+        {
+          "passage_id": "statute-contract-extract:5703:6650",
+          "document_id": "statute-contract-extract",
+          "start": 5703,
+          "end": 6650,
+          "score": 0.027046783625730993
+        },
+        {
+          "passage_id": "statute-contract-extract:15907:17073",
+          "document_id": "statute-contract-extract",
+          "start": 15907,
+          "end": 17073,
+          "score": 0.02666666666666667
+        },
+        {
+          "passage_id": "statute-contract-extract:10980:11941",
+          "document_id": "statute-contract-extract",
+          "start": 10980,
+          "end": 11941,
+          "score": 0.026334026334026334
+        },
+        {
+          "passage_id": "statute-contract-extract:0:997",
+          "document_id": "statute-contract-extract",
+          "start": 0,
+          "end": 997,
+          "score": 0.0260840108401084
+        },
+        {
+          "passage_id": "statute-contract-extract:9486:10397",
+          "document_id": "statute-contract-extract",
+          "start": 9486,
+          "end": 10397,
+          "score": 0.02604430914933198
+        },
+        {
+          "passage_id": "statute-contract-extract:16853:17617",
+          "document_id": "statute-contract-extract",
+          "start": 16853,
+          "end": 17617,
+          "score": 0.025353016688061617
+        },
+        {
+          "passage_id": "statute-contract-extract:7249:8176",
+          "document_id": "statute-contract-extract",
+          "start": 7249,
+          "end": 8176,
+          "score": 0.0251661918328585
+        }
+      ]
+    },
+    {
+      "query_id": "Q09",
+      "method": "word_features",
+      "recall@5": 1.0,
+      "mrr@5": 0.5,
+      "results": [
+        {
+          "passage_id": "statute-contract-extract:12591:13616",
+          "document_id": "statute-contract-extract",
+          "start": 12591,
+          "end": 13616,
+          "score": 0.8951899027548526
+        },
+        {
+          "passage_id": "statute-contract-extract:11758:12801",
+          "document_id": "statute-contract-extract",
+          "start": 11758,
+          "end": 12801,
+          "score": 0.8520019079747566
+        },
+        {
+          "passage_id": "statute-contract-extract:4937:5889",
+          "document_id": "statute-contract-extract",
+          "start": 4937,
+          "end": 5889,
+          "score": 0.7445861092730124
+        },
+        {
+          "passage_id": "statute-contract-extract:14266:15242",
+          "document_id": "statute-contract-extract",
+          "start": 14266,
+          "end": 15242,
+          "score": 0.6856248775293358
+        },
+        {
+          "passage_id": "statute-contract-extract:8733:9650",
+          "document_id": "statute-contract-extract",
+          "start": 8733,
+          "end": 9650,
+          "score": 0.6714459964666919
+        },
+        {
+          "passage_id": "statute-contract-extract:8000:8911",
+          "document_id": "statute-contract-extract",
+          "start": 8000,
+          "end": 8911,
+          "score": 0.6478947832062515
+        },
+        {
+          "passage_id": "statute-contract-extract:0:997",
+          "document_id": "statute-contract-extract",
+          "start": 0,
+          "end": 997,
+          "score": 0.6284990073446389
+        },
+        {
+          "passage_id": "statute-contract-extract:3415:4382",
+          "document_id": "statute-contract-extract",
+          "start": 3415,
+          "end": 4382,
+          "score": 0.5506263703844432
+        },
+        {
+          "passage_id": "statute-contract-extract:13410:14447",
+          "document_id": "statute-contract-extract",
+          "start": 13410,
+          "end": 14447,
+          "score": 0.45220122300339183
+        },
+        {
+          "passage_id": "statute-contract-extract:9486:10397",
+          "document_id": "statute-contract-extract",
+          "start": 9486,
+          "end": 10397,
+          "score": 0.427369530456236
+        },
+        {
+          "passage_id": "statute-contract-extract:10980:11941",
+          "document_id": "statute-contract-extract",
+          "start": 10980,
+          "end": 11941,
+          "score": 0.4099311289114643
+        },
+        {
+          "passage_id": "statute-contract-extract:15056:16138",
+          "document_id": "statute-contract-extract",
+          "start": 15056,
+          "end": 16138,
+          "score": 0.4025450369956477
+        },
+        {
+          "passage_id": "statute-contract-extract:1630:2699",
+          "document_id": "statute-contract-extract",
+          "start": 1630,
+          "end": 2699,
+          "score": 0.39575898793607067
+        },
+        {
+          "passage_id": "statute-contract-extract:2463:3599",
+          "document_id": "statute-contract-extract",
+          "start": 2463,
+          "end": 3599,
+          "score": 0.374259657562947
+        },
+        {
+          "passage_id": "statute-contract-extract:6453:7431",
+          "document_id": "statute-contract-extract",
+          "start": 6453,
+          "end": 7431,
+          "score": 0.3450347326655832
+        },
+        {
+          "passage_id": "statute-contract-extract:4184:5103",
+          "document_id": "statute-contract-extract",
+          "start": 4184,
+          "end": 5103,
+          "score": 0.3184089678801117
+        },
+        {
+          "passage_id": "statute-contract-extract:5703:6650",
+          "document_id": "statute-contract-extract",
+          "start": 5703,
+          "end": 6650,
+          "score": 0.2587739438443165
+        },
+        {
+          "passage_id": "statute-contract-extract:15907:17073",
+          "document_id": "statute-contract-extract",
+          "start": 15907,
+          "end": 17073,
+          "score": 0.1700628614608436
+        },
+        {
+          "passage_id": "statute-contract-extract:7249:8176",
+          "document_id": "statute-contract-extract",
+          "start": 7249,
+          "end": 8176,
+          "score": 0.12912309845138986
+        },
+        {
+          "passage_id": "statute-contract-extract:16853:17617",
+          "document_id": "statute-contract-extract",
+          "start": 16853,
+          "end": 17617,
+          "score": 0.11531058216147785
+        }
+      ]
+    },
+    {
+      "query_id": "Q09",
+      "method": "word_and_char_features",
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "results": [
+        {
+          "passage_id": "statute-contract-extract:11758:12801",
+          "document_id": "statute-contract-extract",
+          "start": 11758,
+          "end": 12801,
+          "score": 0.9506521829410891
+        },
+        {
+          "passage_id": "statute-contract-extract:12591:13616",
+          "document_id": "statute-contract-extract",
+          "start": 12591,
+          "end": 13616,
+          "score": 0.9275169050973795
+        },
+        {
+          "passage_id": "statute-contract-extract:8000:8911",
+          "document_id": "statute-contract-extract",
+          "start": 8000,
+          "end": 8911,
+          "score": 0.8882687263511214
+        },
+        {
+          "passage_id": "statute-contract-extract:8733:9650",
+          "document_id": "statute-contract-extract",
+          "start": 8733,
+          "end": 9650,
+          "score": 0.8853195776707112
+        },
+        {
+          "passage_id": "statute-contract-extract:4937:5889",
+          "document_id": "statute-contract-extract",
+          "start": 4937,
+          "end": 5889,
+          "score": 0.8736785072395136
+        },
+        {
+          "passage_id": "statute-contract-extract:14266:15242",
+          "document_id": "statute-contract-extract",
+          "start": 14266,
+          "end": 15242,
+          "score": 0.7982626010105858
+        },
+        {
+          "passage_id": "statute-contract-extract:3415:4382",
+          "document_id": "statute-contract-extract",
+          "start": 3415,
+          "end": 4382,
+          "score": 0.7808605934837899
+        },
+        {
+          "passage_id": "statute-contract-extract:9486:10397",
+          "document_id": "statute-contract-extract",
+          "start": 9486,
+          "end": 10397,
+          "score": 0.7476904098826094
+        },
+        {
+          "passage_id": "statute-contract-extract:1630:2699",
+          "document_id": "statute-contract-extract",
+          "start": 1630,
+          "end": 2699,
+          "score": 0.7459720086420446
+        },
+        {
+          "passage_id": "statute-contract-extract:15056:16138",
+          "document_id": "statute-contract-extract",
+          "start": 15056,
+          "end": 16138,
+          "score": 0.7432892154552594
+        },
+        {
+          "passage_id": "statute-contract-extract:13410:14447",
+          "document_id": "statute-contract-extract",
+          "start": 13410,
+          "end": 14447,
+          "score": 0.7023036988034197
+        },
+        {
+          "passage_id": "statute-contract-extract:2463:3599",
+          "document_id": "statute-contract-extract",
+          "start": 2463,
+          "end": 3599,
+          "score": 0.6870689816931274
+        },
+        {
+          "passage_id": "statute-contract-extract:4184:5103",
+          "document_id": "statute-contract-extract",
+          "start": 4184,
+          "end": 5103,
+          "score": 0.6849946876248553
+        },
+        {
+          "passage_id": "statute-contract-extract:6453:7431",
+          "document_id": "statute-contract-extract",
+          "start": 6453,
+          "end": 7431,
+          "score": 0.6613478723853866
+        },
+        {
+          "passage_id": "statute-contract-extract:5703:6650",
+          "document_id": "statute-contract-extract",
+          "start": 5703,
+          "end": 6650,
+          "score": 0.5934557121611121
+        },
+        {
+          "passage_id": "statute-contract-extract:0:997",
+          "document_id": "statute-contract-extract",
+          "start": 0,
+          "end": 997,
+          "score": 0.5780242568608696
+        },
+        {
+          "passage_id": "statute-contract-extract:10980:11941",
+          "document_id": "statute-contract-extract",
+          "start": 10980,
+          "end": 11941,
+          "score": 0.5272129129729602
+        },
+        {
+          "passage_id": "statute-contract-extract:7249:8176",
+          "document_id": "statute-contract-extract",
+          "start": 7249,
+          "end": 8176,
+          "score": 0.39208650704045084
+        },
+        {
+          "passage_id": "statute-contract-extract:15907:17073",
+          "document_id": "statute-contract-extract",
+          "start": 15907,
+          "end": 17073,
+          "score": 0.30191234175110954
+        },
+        {
+          "passage_id": "statute-contract-extract:16853:17617",
+          "document_id": "statute-contract-extract",
+          "start": 16853,
+          "end": 17617,
+          "score": 0.21987765333804185
+        }
+      ]
+    },
+    {
+      "query_id": "Q10",
+      "method": "hybrid",
+      "recall@5": 0.0,
+      "mrr@5": 0,
+      "results": [
+        {
+          "passage_id": "sc-d49d61fc4803b680:6288:7334",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 6288,
+          "end": 7334,
+          "score": 0.032018442622950824
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:30508:31567",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 30508,
+          "end": 31567,
+          "score": 0.0315136476426799
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:60269:61385",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 60269,
+          "end": 61385,
+          "score": 0.030621785881252923
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:48804:49910",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 48804,
+          "end": 49910,
+          "score": 0.02976190476190476
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:61151:62245",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 61151,
+          "end": 62245,
+          "score": 0.029709507042253523
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:45355:46414",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 45355,
+          "end": 46414,
+          "score": 0.0288981288981289
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:5353:6501",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 5353,
+          "end": 6501,
+          "score": 0.028298204527712725
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:14433:15505",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 14433,
+          "end": 15505,
+          "score": 0.02819138376017471
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:35906:37036",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 35906,
+          "end": 37036,
+          "score": 0.027526395173453996
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:12674:13742",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 12674,
+          "end": 13742,
+          "score": 0.027443609022556388
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:53510:54577",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 53510,
+          "end": 54577,
+          "score": 0.027212143650499815
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:18210:19220",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 18210,
+          "end": 19220,
+          "score": 0.02658450704225352
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:34990:36123",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 34990,
+          "end": 36123,
+          "score": 0.026153846153846153
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:14844:15892",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 14844,
+          "end": 15892,
+          "score": 0.025252525252525256
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:4442:5578",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 4442,
+          "end": 5578,
+          "score": 0.024276377217553685
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:42008:43025",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 42008,
+          "end": 43025,
+          "score": 0.02419816723940435
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:29518:30609",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 29518,
+          "end": 30609,
+          "score": 0.023994452149791956
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:48325:49394",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 48325,
+          "end": 49394,
+          "score": 0.023934382143337367
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:10949:12026",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 10949,
+          "end": 12026,
+          "score": 0.02325870646766169
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:19001:20094",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 19001,
+          "end": 20094,
+          "score": 0.023138297872340424
+        }
+      ]
+    },
+    {
+      "query_id": "Q10",
+      "method": "word_features",
+      "recall@5": 0.0,
+      "mrr@5": 0,
+      "results": [
+        {
+          "passage_id": "sc-d49d61fc4803b680:5353:6501",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 5353,
+          "end": 6501,
+          "score": 0.9962295147936133
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:6288:7334",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 6288,
+          "end": 7334,
+          "score": 0.9942168445334411
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:4442:5578",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 4442,
+          "end": 5578,
+          "score": 0.9452140797520484
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:30508:31567",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 30508,
+          "end": 31567,
+          "score": 0.9135281001303639
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:61151:62245",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 61151,
+          "end": 62245,
+          "score": 0.909343221096989
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:12674:13742",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 12674,
+          "end": 13742,
+          "score": 0.9049888630348555
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:14844:15892",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 14844,
+          "end": 15892,
+          "score": 0.8998878333438592
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:60269:61385",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 60269,
+          "end": 61385,
+          "score": 0.89919215731701
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:48325:49394",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 48325,
+          "end": 49394,
+          "score": 0.8274570407549875
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:18210:19220",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 18210,
+          "end": 19220,
+          "score": 0.7651468875637216
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:14433:15505",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 14433,
+          "end": 15505,
+          "score": 0.7369887621614855
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:19001:20094",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 19001,
+          "end": 20094,
+          "score": 0.7264838933900352
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:45355:46414",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 45355,
+          "end": 46414,
+          "score": 0.725800433906109
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:48804:49910",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 48804,
+          "end": 49910,
+          "score": 0.7065710968653567
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:34990:36123",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 34990,
+          "end": 36123,
+          "score": 0.5833840040849728
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:35906:37036",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 35906,
+          "end": 37036,
+          "score": 0.5763019203736706
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:53510:54577",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 53510,
+          "end": 54577,
+          "score": 0.532430426843534
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:42008:43025",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 42008,
+          "end": 43025,
+          "score": 0.4621858542943708
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:29518:30609",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 29518,
+          "end": 30609,
+          "score": 0.45760159755804386
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:10949:12026",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 10949,
+          "end": 12026,
+          "score": 0.29645798367699405
+        }
+      ]
+    },
+    {
+      "query_id": "Q10",
+      "method": "word_and_char_features",
+      "recall@5": 0.0,
+      "mrr@5": 0,
+      "results": [
+        {
+          "passage_id": "sc-d49d61fc4803b680:5353:6501",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 5353,
+          "end": 6501,
+          "score": 0.9981647736697301
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:6288:7334",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 6288,
+          "end": 7334,
+          "score": 0.9976873086980063
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:30508:31567",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 30508,
+          "end": 31567,
+          "score": 0.9823478686108879
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:60269:61385",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 60269,
+          "end": 61385,
+          "score": 0.9722966902544157
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:4442:5578",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 4442,
+          "end": 5578,
+          "score": 0.9703017876560753
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:12674:13742",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 12674,
+          "end": 13742,
+          "score": 0.9622455959505125
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:61151:62245",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 61151,
+          "end": 62245,
+          "score": 0.9604051023639194
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:48325:49394",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 48325,
+          "end": 49394,
+          "score": 0.9547713309243027
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:45355:46414",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 45355,
+          "end": 46414,
+          "score": 0.9518820338911484
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:18210:19220",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 18210,
+          "end": 19220,
+          "score": 0.9414304373943805
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:14844:15892",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 14844,
+          "end": 15892,
+          "score": 0.9349865894059561
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:48804:49910",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 48804,
+          "end": 49910,
+          "score": 0.9340843072213295
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:19001:20094",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 19001,
+          "end": 20094,
+          "score": 0.9256907122057032
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:14433:15505",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 14433,
+          "end": 15505,
+          "score": 0.8798502066539862
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:35906:37036",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 35906,
+          "end": 37036,
+          "score": 0.8791860561189849
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:42008:43025",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 42008,
+          "end": 43025,
+          "score": 0.8611036578082216
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:34990:36123",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 34990,
+          "end": 36123,
+          "score": 0.8462873991179729
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:53510:54577",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 53510,
+          "end": 54577,
+          "score": 0.8192723926716854
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:29518:30609",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 29518,
+          "end": 30609,
+          "score": 0.760405940272479
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:10949:12026",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 10949,
+          "end": 12026,
+          "score": 0.6323105349757449
+        }
+      ]
+    }
+  ],
+  "objective": "Logistic regression binary cross entropy; rank by relevance probability",
+  "ablation": "only change char 3\u20134 gram TF-IDF cosine feature; same word overlap features, classifier and data",
+  "matching": "exact document/version and >=50% reference overlap"
+}

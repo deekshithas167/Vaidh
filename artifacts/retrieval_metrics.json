@@ -1,0 +1,5488 @@
+{
+  "coverage": {
+    "records": 244,
+    "words": 1000000,
+    "passages": 6960
+  },
+  "dense_method": "96-dimensional TF-IDF truncated SVD (latent semantic analysis); not a pretrained neural model",
+  "matching": "same document and text_sha256, >=50% reference span overlap; each reference counted once",
+  "averages": {
+    "sparse": {
+      "recall@5": 0.6,
+      "mrr@5": 0.6
+    },
+    "dense": {
+      "recall@5": 0.5,
+      "mrr@5": 0.3333333333333333
+    },
+    "hybrid": {
+      "recall@5": 0.6,
+      "mrr@5": 0.55
+    }
+  },
+  "per_query": [
+    {
+      "query_id": "Q01",
+      "question": "What limit does Section 74 place on compensation for a contractual penalty?",
+      "method": "sparse",
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "results": [
+        {
+          "passage_id": "sc-796c056cd27c4167:23315:24393",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 23315,
+          "end": 24393,
+          "score": 25.80114655774391
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:60201:61287",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 60201,
+          "end": 61287,
+          "score": 25.53320781412378
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:59402:60416",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 59402,
+          "end": 60416,
+          "score": 23.318380997119124
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:7505:8551",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 7505,
+          "end": 8551,
+          "score": 23.159281219558558
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:10926:11941",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 10926,
+          "end": 11941,
+          "score": 22.420351988650115
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:25024:26079",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 25024,
+          "end": 26079,
+          "score": 20.737227658281572
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:29182:30251",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 29182,
+          "end": 30251,
+          "score": 20.305963037807032
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:8330:9426",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 8330,
+          "end": 9426,
+          "score": 18.912625397847528
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:86913:87939",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 86913,
+          "end": 87939,
+          "score": 18.789084678579222
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:80129:81150",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 80129,
+          "end": 81150,
+          "score": 18.448417897216117
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:28326:29384",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 28326,
+          "end": 29384,
+          "score": 18.26788627987839
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:9223:10286",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 9223,
+          "end": 10286,
+          "score": 18.1254854341306
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:11744:12778",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 11744,
+          "end": 12778,
+          "score": 17.964896052552163
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:65238:66322",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 65238,
+          "end": 66322,
+          "score": 17.641076748225938
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:6796:7840",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 6796,
+          "end": 7840,
+          "score": 17.535965915977414
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:5891:6899",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 5891,
+          "end": 6899,
+          "score": 17.03531511529482
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:24202:25234",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 24202,
+          "end": 25234,
+          "score": 16.85364750591946
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:56922:57936",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 56922,
+          "end": 57936,
+          "score": 16.779037799045387
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:6698:7687",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 6698,
+          "end": 7687,
+          "score": 16.580568156262764
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:26694:27718",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 26694,
+          "end": 27718,
+          "score": 16.55201839508143
+        }
+      ]
+    },
+    {
+      "query_id": "Q01",
+      "question": "What limit does Section 74 place on compensation for a contractual penalty?",
+      "method": "dense",
+      "recall@5": 0.0,
+      "mrr@5": 0,
+      "results": [
+        {
+          "passage_id": "sc-26aa2adfaf277f30:7505:8551",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 7505,
+          "end": 8551,
+          "score": 0.8404036164283752
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:10926:11941",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 10926,
+          "end": 11941,
+          "score": 0.8158984184265137
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:26694:27718",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 26694,
+          "end": 27718,
+          "score": 0.7981088757514954
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:61085:62126",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 61085,
+          "end": 62126,
+          "score": 0.7929909229278564
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:21574:22688",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 21574,
+          "end": 22688,
+          "score": 0.7880095839500427
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:23315:24393",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 23315,
+          "end": 24393,
+          "score": 0.7788516283035278
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:25024:26079",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 25024,
+          "end": 26079,
+          "score": 0.7766318321228027
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:10094:11089",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 10094,
+          "end": 11089,
+          "score": 0.7692939639091492
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:80129:81150",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 80129,
+          "end": 81150,
+          "score": 0.7615428566932678
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:29182:30251",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 29182,
+          "end": 30251,
+          "score": 0.7584454417228699
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:60201:61287",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 60201,
+          "end": 61287,
+          "score": 0.7574517726898193
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:27542:28522",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 27542,
+          "end": 28522,
+          "score": 0.7558175325393677
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:5891:6899",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 5891,
+          "end": 6899,
+          "score": 0.7530036568641663
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:10104:11135",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 10104,
+          "end": 11135,
+          "score": 0.7513905167579651
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:6698:7687",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 6698,
+          "end": 7687,
+          "score": 0.7506359219551086
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:65238:66322",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 65238,
+          "end": 66322,
+          "score": 0.7498940229415894
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:8330:9426",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 8330,
+          "end": 9426,
+          "score": 0.7413396239280701
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:11744:12778",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 11744,
+          "end": 12778,
+          "score": 0.7409128546714783
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:56922:57936",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 56922,
+          "end": 57936,
+          "score": 0.740311324596405
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:25869:26903",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 25869,
+          "end": 26903,
+          "score": 0.7368057370185852
+        }
+      ]
+    },
+    {
+      "query_id": "Q01",
+      "question": "What limit does Section 74 place on compensation for a contractual penalty?",
+      "method": "hybrid",
+      "recall@5": 1.0,
+      "mrr@5": 0.5,
+      "results": [
+        {
+          "passage_id": "sc-26aa2adfaf277f30:7505:8551",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 7505,
+          "end": 8551,
+          "score": 0.032018442622950824
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:23315:24393",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 23315,
+          "end": 24393,
+          "score": 0.031544957774465976
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:10926:11941",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 10926,
+          "end": 11941,
+          "score": 0.0315136476426799
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:60201:61287",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 60201,
+          "end": 61287,
+          "score": 0.03021353930031804
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:25024:26079",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 25024,
+          "end": 26079,
+          "score": 0.03007688828584351
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:29182:30251",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 29182,
+          "end": 30251,
+          "score": 0.029211087420042643
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:80129:81150",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 80129,
+          "end": 81150,
+          "score": 0.02877846790890269
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:26694:27718",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 26694,
+          "end": 27718,
+          "score": 0.028373015873015873
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:59402:60416",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 59402,
+          "end": 60416,
+          "score": 0.027777777777777776
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:8330:9426",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 8330,
+          "end": 9426,
+          "score": 0.027692895339954164
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:61085:62126",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 61085,
+          "end": 62126,
+          "score": 0.026860955056179775
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:5891:6899",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 5891,
+          "end": 6899,
+          "score": 0.026856524873828405
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:10094:11089",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 10094,
+          "end": 11089,
+          "score": 0.026754075124025514
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:65238:66322",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 65238,
+          "end": 66322,
+          "score": 0.02667140825035562
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:11744:12778",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 11744,
+          "end": 12778,
+          "score": 0.02651914295749912
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:28326:29384",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 28326,
+          "end": 29384,
+          "score": 0.0264301860545992
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:6698:7687",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 6698,
+          "end": 7687,
+          "score": 0.0259915611814346
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:86913:87939",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 86913,
+          "end": 87939,
+          "score": 0.025728708679368183
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:56922:57936",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 56922,
+          "end": 57936,
+          "score": 0.025478740668614087
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:21574:22688",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 21574,
+          "end": 22688,
+          "score": 0.02528560548362529
+        }
+      ]
+    },
+    {
+      "query_id": "Q02",
+      "question": "When loss from a broken supply contract can be calculated, what evidence must the party claiming compensation provide?",
+      "method": "sparse",
+      "recall@5": 0.0,
+      "mrr@5": 0,
+      "results": [
+        {
+          "passage_id": "sc-796c056cd27c4167:24202:25234",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 24202,
+          "end": 25234,
+          "score": 37.24796302031105
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:57720:58767",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 57720,
+          "end": 58767,
+          "score": 36.42386678900675
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:10897:11937",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 10897,
+          "end": 11937,
+          "score": 35.536108392623674
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:80945:81982",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 80945,
+          "end": 81982,
+          "score": 35.49614361858998
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:56922:57936",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 56922,
+          "end": 57936,
+          "score": 35.08582058328537
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:80129:81150",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 80129,
+          "end": 81150,
+          "score": 34.28845219391445
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:62724:63765",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 62724,
+          "end": 63765,
+          "score": 33.47395862571274
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:11714:12770",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 11714,
+          "end": 12770,
+          "score": 33.470273149131835
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:60201:61287",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 60201,
+          "end": 61287,
+          "score": 31.17263863322788
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:20813:21784",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 20813,
+          "end": 21784,
+          "score": 30.7044398704804
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:77597:78675",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 77597,
+          "end": 78675,
+          "score": 29.596959775513483
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:30054:31095",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 30054,
+          "end": 31095,
+          "score": 28.891136359978034
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:56101:57123",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 56101,
+          "end": 57123,
+          "score": 28.741630662342114
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:86913:87939",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 86913,
+          "end": 87939,
+          "score": 28.24544443646679
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:5891:6899",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 5891,
+          "end": 6899,
+          "score": 27.230686195764022
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:10104:11135",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 10104,
+          "end": 11135,
+          "score": 26.491410950893577
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:23315:24393",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 23315,
+          "end": 24393,
+          "score": 26.461090080714165
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:14315:15304",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 14315,
+          "end": 15304,
+          "score": 26.26599572130513
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:15931:16973",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 15931,
+          "end": 16973,
+          "score": 25.821274046352258
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:15118:16133",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 15118,
+          "end": 16133,
+          "score": 24.1274974473709
+        }
+      ]
+    },
+    {
+      "query_id": "Q02",
+      "question": "When loss from a broken supply contract can be calculated, what evidence must the party claiming compensation provide?",
+      "method": "dense",
+      "recall@5": 0.0,
+      "mrr@5": 0,
+      "results": [
+        {
+          "passage_id": "sc-2438a5933b0f5db1:80945:81982",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 80945,
+          "end": 81982,
+          "score": 0.880859375
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:10897:11937",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 10897,
+          "end": 11937,
+          "score": 0.85683673620224
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:86913:87939",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 86913,
+          "end": 87939,
+          "score": 0.8541649580001831
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:24202:25234",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 24202,
+          "end": 25234,
+          "score": 0.8534336090087891
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:57720:58767",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 57720,
+          "end": 58767,
+          "score": 0.8386926651000977
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:56922:57936",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 56922,
+          "end": 57936,
+          "score": 0.8268128633499146
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:60201:61287",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 60201,
+          "end": 61287,
+          "score": 0.8203805088996887
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:80129:81150",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 80129,
+          "end": 81150,
+          "score": 0.8183504939079285
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:61946:62935",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 61946,
+          "end": 62935,
+          "score": 0.8110752105712891
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:23315:24393",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 23315,
+          "end": 24393,
+          "score": 0.7942384481430054
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:15118:16133",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 15118,
+          "end": 16133,
+          "score": 0.7932128310203552
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:14315:15304",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 14315,
+          "end": 15304,
+          "score": 0.7878227233886719
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:20813:21784",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 20813,
+          "end": 21784,
+          "score": 0.7773749828338623
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:62724:63765",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 62724,
+          "end": 63765,
+          "score": 0.7734184265136719
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:11714:12770",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 11714,
+          "end": 12770,
+          "score": 0.7721367478370667
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:21574:22688",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 21574,
+          "end": 22688,
+          "score": 0.7667419910430908
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:83507:84528",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 83507,
+          "end": 84528,
+          "score": 0.7634197473526001
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:3407:4465",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 3407,
+          "end": 4465,
+          "score": 0.7583703994750977
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:7633:8674",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 7633,
+          "end": 8674,
+          "score": 0.7560917735099792
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:81800:82842",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 81800,
+          "end": 82842,
+          "score": 0.7518802881240845
+        }
+      ]
+    },
+    {
+      "query_id": "Q02",
+      "question": "When loss from a broken supply contract can be calculated, what evidence must the party claiming compensation provide?",
+      "method": "hybrid",
+      "recall@5": 0.0,
+      "mrr@5": 0,
+      "results": [
+        {
+          "passage_id": "sc-796c056cd27c4167:24202:25234",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 24202,
+          "end": 25234,
+          "score": 0.032018442622950824
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:80945:81982",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 80945,
+          "end": 81982,
+          "score": 0.032018442622950824
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:10897:11937",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 10897,
+          "end": 11937,
+          "score": 0.03200204813108039
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:57720:58767",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 57720,
+          "end": 58767,
+          "score": 0.0315136476426799
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:56922:57936",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 56922,
+          "end": 57936,
+          "score": 0.030536130536130537
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:80129:81150",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 80129,
+          "end": 81150,
+          "score": 0.029857397504456328
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:60201:61287",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 60201,
+          "end": 61287,
+          "score": 0.029418126757516764
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:86913:87939",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 86913,
+          "end": 87939,
+          "score": 0.029386529386529386
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:62724:63765",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 62724,
+          "end": 63765,
+          "score": 0.028438886647841874
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:11714:12770",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 11714,
+          "end": 12770,
+          "score": 0.02803921568627451
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:20813:21784",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 20813,
+          "end": 21784,
+          "score": 0.027984344422700584
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:23315:24393",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 23315,
+          "end": 24393,
+          "score": 0.027272727272727275
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:14315:15304",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 14315,
+          "end": 15304,
+          "score": 0.026709401709401708
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:15118:16133",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 15118,
+          "end": 16133,
+          "score": 0.02658450704225352
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:5891:6899",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 5891,
+          "end": 6899,
+          "score": 0.025679012345679014
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:10104:11135",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 10104,
+          "end": 11135,
+          "score": 0.025353016688061617
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:56101:57123",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 56101,
+          "end": 57123,
+          "score": 0.025062266500622665
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:7633:8674",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 7633,
+          "end": 8674,
+          "score": 0.02485334979932078
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:21574:22688",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 21574,
+          "end": 22688,
+          "score": 0.02478580171358629
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:30054:31095",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 30054,
+          "end": 31095,
+          "score": 0.0246415770609319
+        }
+      ]
+    },
+    {
+      "query_id": "Q03",
+      "question": "Can agreed damages be recovered where it is difficult to prove exact loss and the amount is a genuine pre-estimate?",
+      "method": "sparse",
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "results": [
+        {
+          "passage_id": "sc-2438a5933b0f5db1:85188:86252",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 85188,
+          "end": 86252,
+          "score": 42.51069539323436
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:86055:87134",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 86055,
+          "end": 87134,
+          "score": 34.21305259054552
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:55254:56330",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 55254,
+          "end": 56330,
+          "score": 33.326211189534874
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:54356:55435",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 54356,
+          "end": 55435,
+          "score": 30.86756854496312
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:93669:94710",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 93669,
+          "end": 94710,
+          "score": 30.442027053567227
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:58570:59597",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 58570,
+          "end": 59597,
+          "score": 28.647627452261492
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:11714:12770",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 11714,
+          "end": 12770,
+          "score": 28.334130171198083
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:89453:90520",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 89453,
+          "end": 90520,
+          "score": 27.353215604824083
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:62724:63765",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 62724,
+          "end": 63765,
+          "score": 23.224663398274224
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:53545:54572",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 53545,
+          "end": 54572,
+          "score": 23.211510218423015
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:50172:51188",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 50172,
+          "end": 51188,
+          "score": 22.119416371439552
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:88592:89657",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 88592,
+          "end": 89657,
+          "score": 21.99673946651982
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:94494:95528",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 94494,
+          "end": 95528,
+          "score": 21.70294413958969
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:15931:16973",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 15931,
+          "end": 16973,
+          "score": 21.332604259837133
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:14315:15304",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 14315,
+          "end": 15304,
+          "score": 20.634964640472294
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:57720:58767",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 57720,
+          "end": 58767,
+          "score": 20.629103679535376
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:45016:46138",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 45016,
+          "end": 46138,
+          "score": 19.80366024141691
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:15118:16133",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 15118,
+          "end": 16133,
+          "score": 19.672301395379783
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:48498:49521",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 48498,
+          "end": 49521,
+          "score": 19.590432265949378
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:30877:31912",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 30877,
+          "end": 31912,
+          "score": 19.58991437551057
+        }
+      ]
+    },
+    {
+      "query_id": "Q03",
+      "question": "Can agreed damages be recovered where it is difficult to prove exact loss and the amount is a genuine pre-estimate?",
+      "method": "dense",
+      "recall@5": 1.0,
+      "mrr@5": 0.5,
+      "results": [
+        {
+          "passage_id": "sc-2438a5933b0f5db1:79293:80348",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 79293,
+          "end": 80348,
+          "score": 0.7741291522979736
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:86055:87134",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 86055,
+          "end": 87134,
+          "score": 0.7612203359603882
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:85188:86252",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 85188,
+          "end": 86252,
+          "score": 0.7607439756393433
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:84339:85400",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 84339,
+          "end": 85400,
+          "score": 0.7533037662506104
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:86913:87939",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 86913,
+          "end": 87939,
+          "score": 0.7504584193229675
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:58570:59597",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 58570,
+          "end": 59597,
+          "score": 0.7468570470809937
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:11714:12770",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 11714,
+          "end": 12770,
+          "score": 0.7452428936958313
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:54356:55435",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 54356,
+          "end": 55435,
+          "score": 0.7262122631072998
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:83507:84528",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 83507,
+          "end": 84528,
+          "score": 0.7231799364089966
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:15931:16973",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 15931,
+          "end": 16973,
+          "score": 0.7141353487968445
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:48498:49521",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 48498,
+          "end": 49521,
+          "score": 0.7138082981109619
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:65238:66322",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 65238,
+          "end": 66322,
+          "score": 0.7110590934753418
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:81800:82842",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 81800,
+          "end": 82842,
+          "score": 0.7094677686691284
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:87737:88792",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 87737,
+          "end": 88792,
+          "score": 0.7086901664733887
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:62724:63765",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 62724,
+          "end": 63765,
+          "score": 0.7084608674049377
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:94494:95528",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 94494,
+          "end": 95528,
+          "score": 0.7053638696670532
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:57720:58767",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 57720,
+          "end": 58767,
+          "score": 0.7025506496429443
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:89453:90520",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 89453,
+          "end": 90520,
+          "score": 0.7025216817855835
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:45908:46999",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 45908,
+          "end": 46999,
+          "score": 0.6922628879547119
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:61946:62935",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 61946,
+          "end": 62935,
+          "score": 0.6907677054405212
+        }
+      ]
+    },
+    {
+      "query_id": "Q03",
+      "question": "Can agreed damages be recovered where it is difficult to prove exact loss and the amount is a genuine pre-estimate?",
+      "method": "hybrid",
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "results": [
+        {
+          "passage_id": "sc-2438a5933b0f5db1:85188:86252",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 85188,
+          "end": 86252,
+          "score": 0.032266458495966696
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:86055:87134",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 86055,
+          "end": 87134,
+          "score": 0.03225806451612903
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:54356:55435",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 54356,
+          "end": 55435,
+          "score": 0.030330882352941176
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:58570:59597",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 58570,
+          "end": 59597,
+          "score": 0.030303030303030304
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:11714:12770",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 11714,
+          "end": 12770,
+          "score": 0.029850746268656716
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:79293:80348",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 79293,
+          "end": 80348,
+          "score": 0.02788769549651404
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:62724:63765",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 62724,
+          "end": 63765,
+          "score": 0.02782608695652174
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:15931:16973",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 15931,
+          "end": 16973,
+          "score": 0.027799227799227798
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:89453:90520",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 89453,
+          "end": 90520,
+          "score": 0.027526395173453996
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:86913:87939",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 86913,
+          "end": 87939,
+          "score": 0.02701252236135957
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:94494:95528",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 94494,
+          "end": 95528,
+          "score": 0.026856524873828405
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:48498:49521",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 48498,
+          "end": 49521,
+          "score": 0.026742734890354787
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:57720:58767",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 57720,
+          "end": 58767,
+          "score": 0.026144907723855092
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:55254:56330",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 55254,
+          "end": 56330,
+          "score": 0.025676937441643323
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:83507:84528",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 83507,
+          "end": 84528,
+          "score": 0.025481764612199396
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:87737:88792",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 87737,
+          "end": 88792,
+          "score": 0.025278219395866455
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:88592:89657",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 88592,
+          "end": 89657,
+          "score": 0.025
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:81800:82842",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 81800,
+          "end": 82842,
+          "score": 0.024934585193166076
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:45908:46999",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 45908,
+          "end": 46999,
+          "score": 0.024706420619185605
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:84339:85400",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 84339,
+          "end": 85400,
+          "score": 0.024634009009009007
+        }
+      ]
+    },
+    {
+      "query_id": "Q04",
+      "question": "Does giving a no-dues certificate or accepting a final bill always prevent a contractor from raising a genuine further claim?",
+      "method": "sparse",
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "results": [
+        {
+          "passage_id": "sc-efbf193a24e75f12:14433:15505",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 14433,
+          "end": 15505,
+          "score": 43.02302219520675
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:48804:49910",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 48804,
+          "end": 49910,
+          "score": 34.15856635172183
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:12674:13742",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 12674,
+          "end": 13742,
+          "score": 31.61880160651572
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:45355:46414",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 45355,
+          "end": 46414,
+          "score": 31.564479058200863
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:6736:7757",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 6736,
+          "end": 7757,
+          "score": 31.0749241112656
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:7550:8591",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 7550,
+          "end": 8591,
+          "score": 25.943548141468316
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:14844:15892",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 14844,
+          "end": 15892,
+          "score": 25.778321222630943
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:5083:6130",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 5083,
+          "end": 6130,
+          "score": 25.32315144402367
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:5937:6927",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 5937,
+          "end": 6927,
+          "score": 25.033937304182295
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:44561:45549",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 44561,
+          "end": 45549,
+          "score": 24.86772903391641
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:61151:62245",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 61151,
+          "end": 62245,
+          "score": 22.680204455899684
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:4280:5266",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 4280,
+          "end": 5266,
+          "score": 22.651199622152262
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:9239:10295",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 9239,
+          "end": 10295,
+          "score": 22.492769647612832
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:47942:49012",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 47942,
+          "end": 49012,
+          "score": 21.490621739546434
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:10949:12026",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 10949,
+          "end": 12026,
+          "score": 21.337742180931798
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:0:1127",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 0,
+          "end": 1127,
+          "score": 20.96798981566624
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:15301:16382",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 15301,
+          "end": 16382,
+          "score": 20.777955436175326
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:20712:21772",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 20712,
+          "end": 21772,
+          "score": 19.93695141730872
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:46226:47299",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 46226,
+          "end": 47299,
+          "score": 19.80755069002064
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:10509:11570",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 10509,
+          "end": 11570,
+          "score": 19.651302974410857
+        }
+      ]
+    },
+    {
+      "query_id": "Q04",
+      "question": "Does giving a no-dues certificate or accepting a final bill always prevent a contractor from raising a genuine further claim?",
+      "method": "dense",
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "results": [
+        {
+          "passage_id": "sc-efbf193a24e75f12:14433:15505",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 14433,
+          "end": 15505,
+          "score": 0.8186376094818115
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:61151:62245",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 61151,
+          "end": 62245,
+          "score": 0.8031598925590515
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:45355:46414",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 45355,
+          "end": 46414,
+          "score": 0.7968479990959167
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:62053:63124",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 62053,
+          "end": 63124,
+          "score": 0.763700008392334
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:48804:49910",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 48804,
+          "end": 49910,
+          "score": 0.7611836194992065
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:30508:31567",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 30508,
+          "end": 31567,
+          "score": 0.746045708656311
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:44561:45549",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 44561,
+          "end": 45549,
+          "score": 0.7411686182022095
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:19001:20094",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 19001,
+          "end": 20094,
+          "score": 0.7334274053573608
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:62916:63996",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 62916,
+          "end": 63996,
+          "score": 0.7231260538101196
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:57609:58669",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 57609,
+          "end": 58669,
+          "score": 0.7218889594078064
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:10949:12026",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 10949,
+          "end": 12026,
+          "score": 0.7205542325973511
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:13539:14649",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 13539,
+          "end": 14649,
+          "score": 0.7196273803710938
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:60269:61385",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 60269,
+          "end": 61385,
+          "score": 0.7160871028900146
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:9822:10942",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 9822,
+          "end": 10942,
+          "score": 0.7143383026123047
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:12469:13532",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 12469,
+          "end": 13532,
+          "score": 0.7071275115013123
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:12674:13742",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 12674,
+          "end": 13742,
+          "score": 0.6962518095970154
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:9239:10295",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 9239,
+          "end": 10295,
+          "score": 0.6754679679870605
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:49692:50843",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 49692,
+          "end": 50843,
+          "score": 0.6720260381698608
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:5937:6927",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 5937,
+          "end": 6927,
+          "score": 0.6633233428001404
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:11835:12896",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 11835,
+          "end": 12896,
+          "score": 0.6579306721687317
+        }
+      ]
+    },
+    {
+      "query_id": "Q04",
+      "question": "Does giving a no-dues certificate or accepting a final bill always prevent a contractor from raising a genuine further claim?",
+      "method": "hybrid",
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "results": [
+        {
+          "passage_id": "sc-efbf193a24e75f12:14433:15505",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 14433,
+          "end": 15505,
+          "score": 0.03278688524590164
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:48804:49910",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 48804,
+          "end": 49910,
+          "score": 0.0315136476426799
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:45355:46414",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 45355,
+          "end": 46414,
+          "score": 0.03149801587301587
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:61151:62245",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 61151,
+          "end": 62245,
+          "score": 0.03021353930031804
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:44561:45549",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 44561,
+          "end": 45549,
+          "score": 0.029211087420042643
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:12674:13742",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 12674,
+          "end": 13742,
+          "score": 0.029030910609857977
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:10949:12026",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 10949,
+          "end": 12026,
+          "score": 0.027417840375586856
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:5937:6927",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 5937,
+          "end": 6927,
+          "score": 0.02715098147128967
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:9239:10295",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 9239,
+          "end": 10295,
+          "score": 0.02668564312399929
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:5083:6130",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 5083,
+          "end": 6130,
+          "score": 0.026470588235294117
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:30508:31567",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 30508,
+          "end": 31567,
+          "score": 0.026021080368906456
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:13539:14649",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 13539,
+          "end": 14649,
+          "score": 0.025937081659973226
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:14844:15892",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 14844,
+          "end": 15892,
+          "score": 0.02512945476698142
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:6736:7757",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 6736,
+          "end": 7757,
+          "score": 0.024313186813186814
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:60269:61385",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 60269,
+          "end": 61385,
+          "score": 0.024224945926459983
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:47942:49012",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 47942,
+          "end": 49012,
+          "score": 0.024039829302987197
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:43686:44746",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 43686,
+          "end": 44746,
+          "score": 0.023959827833572454
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:7550:8591",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 7550,
+          "end": 8591,
+          "score": 0.0236985236985237
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:902:2020",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 902,
+          "end": 2020,
+          "score": 0.023558758314855877
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:35906:37036",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 35906,
+          "end": 37036,
+          "score": 0.023255813953488372
+        }
+      ]
+    },
+    {
+      "query_id": "Q05",
+      "question": "When does a dispute arise for arbitration after a payment claim, and is mere failure to pay enough?",
+      "method": "sparse",
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "results": [
+        {
+          "passage_id": "sc-4c4284c9c3e39208:7747:8719",
+          "document_id": "sc-4c4284c9c3e39208",
+          "start": 7747,
+          "end": 8719,
+          "score": 29.148600347949074
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:18210:19220",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 18210,
+          "end": 19220,
+          "score": 24.164337044562096
+        },
+        {
+          "passage_id": "sc-4c4284c9c3e39208:6131:7176",
+          "document_id": "sc-4c4284c9c3e39208",
+          "start": 6131,
+          "end": 7176,
+          "score": 22.469465547506815
+        },
+        {
+          "passage_id": "sc-4c4284c9c3e39208:1902:2911",
+          "document_id": "sc-4c4284c9c3e39208",
+          "start": 1902,
+          "end": 2911,
+          "score": 22.401686296058866
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:16524:17579",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 16524,
+          "end": 17579,
+          "score": 21.870586100421143
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:15706:16738",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 15706,
+          "end": 16738,
+          "score": 21.20219300302146
+        },
+        {
+          "passage_id": "sc-4c4284c9c3e39208:6988:7928",
+          "document_id": "sc-4c4284c9c3e39208",
+          "start": 6988,
+          "end": 7928,
+          "score": 20.38608186784304
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:23208:24271",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 23208,
+          "end": 24271,
+          "score": 19.254497327375418
+        },
+        {
+          "passage_id": "sc-4c4284c9c3e39208:1016:2112",
+          "document_id": "sc-4c4284c9c3e39208",
+          "start": 1016,
+          "end": 2112,
+          "score": 18.951786350497322
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:73508:74558",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 73508,
+          "end": 74558,
+          "score": 17.687562577862046
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:17375:18422",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 17375,
+          "end": 18422,
+          "score": 16.796493711968356
+        },
+        {
+          "passage_id": "sc-71a194b827fe7b96:26689:27877",
+          "document_id": "sc-71a194b827fe7b96",
+          "start": 26689,
+          "end": 27877,
+          "score": 16.421002047743062
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:19001:20094",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 19001,
+          "end": 20094,
+          "score": 16.321622311940907
+        },
+        {
+          "passage_id": "sc-8dc1834aef48911f:26759:27804",
+          "document_id": "sc-8dc1834aef48911f",
+          "start": 26759,
+          "end": 27804,
+          "score": 15.30816066753554
+        },
+        {
+          "passage_id": "sc-52db978f071281c1:5124:6183",
+          "document_id": "sc-52db978f071281c1",
+          "start": 5124,
+          "end": 6183,
+          "score": 15.174619455521881
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:12938:13964",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 12938,
+          "end": 13964,
+          "score": 15.091084350637907
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:8760:9755",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 8760,
+          "end": 9755,
+          "score": 15.040543491121149
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:10509:11570",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 10509,
+          "end": 11570,
+          "score": 14.936774120240491
+        },
+        {
+          "passage_id": "sc-8dc1834aef48911f:31867:32924",
+          "document_id": "sc-8dc1834aef48911f",
+          "start": 31867,
+          "end": 32924,
+          "score": 14.419579723127463
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:20640:21690",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 20640,
+          "end": 21690,
+          "score": 14.418885763316485
+        }
+      ]
+    },
+    {
+      "query_id": "Q05",
+      "question": "When does a dispute arise for arbitration after a payment claim, and is mere failure to pay enough?",
+      "method": "dense",
+      "recall@5": 1.0,
+      "mrr@5": 0.5,
+      "results": [
+        {
+          "passage_id": "sc-d49d61fc4803b680:18210:19220",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 18210,
+          "end": 19220,
+          "score": 0.7700753211975098
+        },
+        {
+          "passage_id": "sc-4c4284c9c3e39208:7747:8719",
+          "document_id": "sc-4c4284c9c3e39208",
+          "start": 7747,
+          "end": 8719,
+          "score": 0.7578020095825195
+        },
+        {
+          "passage_id": "sc-4c4284c9c3e39208:1902:2911",
+          "document_id": "sc-4c4284c9c3e39208",
+          "start": 1902,
+          "end": 2911,
+          "score": 0.7498204708099365
+        },
+        {
+          "passage_id": "sc-4c4284c9c3e39208:6988:7928",
+          "document_id": "sc-4c4284c9c3e39208",
+          "start": 6988,
+          "end": 7928,
+          "score": 0.6936231851577759
+        },
+        {
+          "passage_id": "sc-4c4284c9c3e39208:6131:7176",
+          "document_id": "sc-4c4284c9c3e39208",
+          "start": 6131,
+          "end": 7176,
+          "score": 0.6935842037200928
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:19001:20094",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 19001,
+          "end": 20094,
+          "score": 0.6603971123695374
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:6288:7334",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 6288,
+          "end": 7334,
+          "score": 0.6596478819847107
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:15706:16738",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 15706,
+          "end": 16738,
+          "score": 0.6431211233139038
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:19872:20912",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 19872,
+          "end": 20912,
+          "score": 0.641402006149292
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:12045:13131",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 12045,
+          "end": 13131,
+          "score": 0.621855616569519
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:13113:14183",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 13113,
+          "end": 14183,
+          "score": 0.6047362685203552
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:21471:22551",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 21471,
+          "end": 22551,
+          "score": 0.5845044851303101
+        },
+        {
+          "passage_id": "sc-8dc1834aef48911f:26759:27804",
+          "document_id": "sc-8dc1834aef48911f",
+          "start": 26759,
+          "end": 27804,
+          "score": 0.5795458555221558
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:12938:13964",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 12938,
+          "end": 13964,
+          "score": 0.5782563090324402
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:14844:15892",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 14844,
+          "end": 15892,
+          "score": 0.5767600536346436
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:17375:18422",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 17375,
+          "end": 18422,
+          "score": 0.5719252824783325
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:20389:21406",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 20389,
+          "end": 21406,
+          "score": 0.5706575512886047
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:20640:21690",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 20640,
+          "end": 21690,
+          "score": 0.5702561140060425
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:23208:24271",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 23208,
+          "end": 24271,
+          "score": 0.5696276426315308
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:11220:12256",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 11220,
+          "end": 12256,
+          "score": 0.5694563388824463
+        }
+      ]
+    },
+    {
+      "query_id": "Q05",
+      "question": "When does a dispute arise for arbitration after a payment claim, and is mere failure to pay enough?",
+      "method": "hybrid",
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "results": [
+        {
+          "passage_id": "sc-4c4284c9c3e39208:7747:8719",
+          "document_id": "sc-4c4284c9c3e39208",
+          "start": 7747,
+          "end": 8719,
+          "score": 0.03252247488101534
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:18210:19220",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 18210,
+          "end": 19220,
+          "score": 0.03252247488101534
+        },
+        {
+          "passage_id": "sc-4c4284c9c3e39208:1902:2911",
+          "document_id": "sc-4c4284c9c3e39208",
+          "start": 1902,
+          "end": 2911,
+          "score": 0.03149801587301587
+        },
+        {
+          "passage_id": "sc-4c4284c9c3e39208:6131:7176",
+          "document_id": "sc-4c4284c9c3e39208",
+          "start": 6131,
+          "end": 7176,
+          "score": 0.03125763125763126
+        },
+        {
+          "passage_id": "sc-4c4284c9c3e39208:6988:7928",
+          "document_id": "sc-4c4284c9c3e39208",
+          "start": 6988,
+          "end": 7928,
+          "score": 0.03055037313432836
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:15706:16738",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 15706,
+          "end": 16738,
+          "score": 0.029857397504456328
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:19001:20094",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 19001,
+          "end": 20094,
+          "score": 0.028850145288501453
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:16524:17579",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 16524,
+          "end": 17579,
+          "score": 0.027579737335834898
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:23208:24271",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 23208,
+          "end": 24271,
+          "score": 0.027364110201042444
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:17375:18422",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 17375,
+          "end": 18422,
+          "score": 0.027242401779095628
+        },
+        {
+          "passage_id": "sc-8dc1834aef48911f:26759:27804",
+          "document_id": "sc-8dc1834aef48911f",
+          "start": 26759,
+          "end": 27804,
+          "score": 0.027212143650499815
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:12938:13964",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 12938,
+          "end": 13964,
+          "score": 0.02667140825035562
+        },
+        {
+          "passage_id": "sc-4c4284c9c3e39208:1016:2112",
+          "document_id": "sc-4c4284c9c3e39208",
+          "start": 1016,
+          "end": 2112,
+          "score": 0.026397515527950312
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:20640:21690",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 20640,
+          "end": 21690,
+          "score": 0.02532051282051282
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:14844:15892",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 14844,
+          "end": 15892,
+          "score": 0.025098039215686277
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:13113:14183",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 13113,
+          "end": 14183,
+          "score": 0.02369989165763814
+        },
+        {
+          "passage_id": "sc-71a194b827fe7b96:26689:27877",
+          "document_id": "sc-71a194b827fe7b96",
+          "start": 26689,
+          "end": 27877,
+          "score": 0.02332285115303983
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:8760:9755",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 8760,
+          "end": 9755,
+          "score": 0.023088023088023088
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:12045:13131",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 12045,
+          "end": 13131,
+          "score": 0.022832722832722835
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:13778:14797",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 13778,
+          "end": 14797,
+          "score": 0.02224666911135558
+        }
+      ]
+    },
+    {
+      "query_id": "Q06",
+      "question": "How does the judgment discuss refusing arbitration referral where the claims are ex facie time-barred?",
+      "method": "sparse",
+      "recall@5": 0.0,
+      "mrr@5": 0,
+      "results": [
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:48325:49394",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 48325,
+          "end": 49394,
+          "score": 35.79321140383233
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:47402:48517",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 47402,
+          "end": 48517,
+          "score": 33.7260202480231
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:22695:23801",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 22695,
+          "end": 23801,
+          "score": 28.838069686823285
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:50986:52008",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 50986,
+          "end": 52008,
+          "score": 23.755831507170296
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:0:1146",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 0,
+          "end": 1146,
+          "score": 23.63938685426633
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:51813:52819",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 51813,
+          "end": 52819,
+          "score": 23.079866818930995
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:53510:54577",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 53510,
+          "end": 54577,
+          "score": 21.251562477067964
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:55197:56123",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 55197,
+          "end": 56123,
+          "score": 20.7100464430684
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:36604:37718",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 36604,
+          "end": 37718,
+          "score": 18.27758737053405
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:45631:46717",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 45631,
+          "end": 46717,
+          "score": 17.449080538832987
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:29518:30609",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 29518,
+          "end": 30609,
+          "score": 16.921495493261745
+        },
+        {
+          "passage_id": "sc-b054af6aaabcea54:6420:7519",
+          "document_id": "sc-b054af6aaabcea54",
+          "start": 6420,
+          "end": 7519,
+          "score": 16.907380701576486
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:54354:55408",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 54354,
+          "end": 55408,
+          "score": 16.795572241701457
+        },
+        {
+          "passage_id": "sc-f62189e6648a7486:5942:7005",
+          "document_id": "sc-f62189e6648a7486",
+          "start": 5942,
+          "end": 7005,
+          "score": 16.177148746257448
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:59330:60482",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 59330,
+          "end": 60482,
+          "score": 16.033181262435246
+        },
+        {
+          "passage_id": "sc-b054af6aaabcea54:5505:6645",
+          "document_id": "sc-b054af6aaabcea54",
+          "start": 5505,
+          "end": 6645,
+          "score": 15.20778706213909
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:2770:3915",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 2770,
+          "end": 3915,
+          "score": 15.150843589868034
+        },
+        {
+          "passage_id": "sc-aae3de9dab655842:9458:10509",
+          "document_id": "sc-aae3de9dab655842",
+          "start": 9458,
+          "end": 10509,
+          "score": 15.10200822445887
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:3714:4798",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 3714,
+          "end": 4798,
+          "score": 15.094284612572375
+        },
+        {
+          "passage_id": "sc-aae3de9dab655842:8609:9676",
+          "document_id": "sc-aae3de9dab655842",
+          "start": 8609,
+          "end": 9676,
+          "score": 14.80028393709522
+        }
+      ]
+    },
+    {
+      "query_id": "Q06",
+      "question": "How does the judgment discuss refusing arbitration referral where the claims are ex facie time-barred?",
+      "method": "dense",
+      "recall@5": 0.0,
+      "mrr@5": 0,
+      "results": [
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:36604:37718",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 36604,
+          "end": 37718,
+          "score": 0.6825729608535767
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:45631:46717",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 45631,
+          "end": 46717,
+          "score": 0.6729596853256226
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:53510:54577",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 53510,
+          "end": 54577,
+          "score": 0.6685833930969238
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:46513:47620",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 46513,
+          "end": 47620,
+          "score": 0.6670325398445129
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:6288:7334",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 6288,
+          "end": 7334,
+          "score": 0.661129355430603
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:50986:52008",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 50986,
+          "end": 52008,
+          "score": 0.6594342589378357
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:48325:49394",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 48325,
+          "end": 49394,
+          "score": 0.6488246321678162
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:47402:48517",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 47402,
+          "end": 48517,
+          "score": 0.6448549032211304
+        },
+        {
+          "passage_id": "sc-4c4284c9c3e39208:1902:2911",
+          "document_id": "sc-4c4284c9c3e39208",
+          "start": 1902,
+          "end": 2911,
+          "score": 0.6403927206993103
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:50022:51187",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 50022,
+          "end": 51187,
+          "score": 0.6338180899620056
+        },
+        {
+          "passage_id": "sc-4c4284c9c3e39208:7747:8719",
+          "document_id": "sc-4c4284c9c3e39208",
+          "start": 7747,
+          "end": 8719,
+          "score": 0.6281612515449524
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:14181:15288",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 14181,
+          "end": 15288,
+          "score": 0.6277788877487183
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:12468:13589",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 12468,
+          "end": 13589,
+          "score": 0.6239026784896851
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:32614:33655",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 32614,
+          "end": 33655,
+          "score": 0.619791567325592
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:29518:30609",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 29518,
+          "end": 30609,
+          "score": 0.6062564849853516
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:51813:52819",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 51813,
+          "end": 52819,
+          "score": 0.6008909940719604
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:49180:50253",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 49180,
+          "end": 50253,
+          "score": 0.5991252064704895
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:15081:16177",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 15081,
+          "end": 16177,
+          "score": 0.5978137254714966
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:55197:56123",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 55197,
+          "end": 56123,
+          "score": 0.597584068775177
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:18210:19220",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 18210,
+          "end": 19220,
+          "score": 0.5954118967056274
+        }
+      ]
+    },
+    {
+      "query_id": "Q06",
+      "question": "How does the judgment discuss refusing arbitration referral where the claims are ex facie time-barred?",
+      "method": "hybrid",
+      "recall@5": 0.0,
+      "mrr@5": 0,
+      "results": [
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:48325:49394",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 48325,
+          "end": 49394,
+          "score": 0.03131881575727918
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:36604:37718",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 36604,
+          "end": 37718,
+          "score": 0.030886196246139225
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:47402:48517",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 47402,
+          "end": 48517,
+          "score": 0.030834914611005692
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:53510:54577",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 53510,
+          "end": 54577,
+          "score": 0.030798389007344232
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:50986:52008",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 50986,
+          "end": 52008,
+          "score": 0.030776515151515152
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:45631:46717",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 45631,
+          "end": 46717,
+          "score": 0.0304147465437788
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:51813:52819",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 51813,
+          "end": 52819,
+          "score": 0.028309409888357256
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:29518:30609",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 29518,
+          "end": 30609,
+          "score": 0.027417840375586856
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:55197:56123",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 55197,
+          "end": 56123,
+          "score": 0.027364110201042444
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:6288:7334",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 6288,
+          "end": 7334,
+          "score": 0.026878868258178604
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:22695:23801",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 22695,
+          "end": 23801,
+          "score": 0.0265113137453563
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:3714:4798",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 3714,
+          "end": 4798,
+          "score": 0.024562989752863168
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:12468:13589",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 12468,
+          "end": 13589,
+          "score": 0.024451318309029312
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:46513:47620",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 46513,
+          "end": 47620,
+          "score": 0.02375508130081301
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:54354:55408",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 54354,
+          "end": 55408,
+          "score": 0.02340736800106397
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:4581:5698",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 4581,
+          "end": 5698,
+          "score": 0.023215244229736982
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:2770:3915",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 2770,
+          "end": 3915,
+          "score": 0.023088023088023088
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:13381:14420",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 13381,
+          "end": 14420,
+          "score": 0.02286386203292396
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:50022:51187",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 50022,
+          "end": 51187,
+          "score": 0.02261904761904762
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:49180:50253",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 49180,
+          "end": 50253,
+          "score": 0.021996021996022
+        }
+      ]
+    },
+    {
+      "query_id": "Q07",
+      "question": "Does impossibility under Section 56 mean only physical or literal impossibility?",
+      "method": "sparse",
+      "recall@5": 0.0,
+      "mrr@5": 0,
+      "results": [
+        {
+          "passage_id": "sc-8fcec41b4f558d04:877:1930",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 877,
+          "end": 1930,
+          "score": 27.49633694984829
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:26764:27781",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 26764,
+          "end": 27781,
+          "score": 24.970250914037273
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:0:1071",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 0,
+          "end": 1071,
+          "score": 24.73019171896632
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:19388:20399",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 19388,
+          "end": 20399,
+          "score": 24.728390088503303
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:20201:21234",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 20201,
+          "end": 21234,
+          "score": 20.941147578281697
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:16753:17796",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 16753,
+          "end": 17796,
+          "score": 20.614045705806006
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:58687:59779",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 58687,
+          "end": 59779,
+          "score": 19.58198707473475
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:27597:28633",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 27597,
+          "end": 28633,
+          "score": 17.2301561455925
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:62159:63258",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 62159,
+          "end": 63258,
+          "score": 16.27959039568704
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:18521:19593",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 18521,
+          "end": 19593,
+          "score": 15.824709526061142
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:63018:64122",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 63018,
+          "end": 64122,
+          "score": 14.895684718176721
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:61338:62387",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 61338,
+          "end": 62387,
+          "score": 14.699621455471704
+        },
+        {
+          "passage_id": "sc-2a265e44ec2ea1e3:43779:44806",
+          "document_id": "sc-2a265e44ec2ea1e3",
+          "start": 43779,
+          "end": 44806,
+          "score": 13.245154811216407
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:53554:54648",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 53554,
+          "end": 54648,
+          "score": 12.837765243445663
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:20923:21992",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 20923,
+          "end": 21992,
+          "score": 12.710193816788127
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:49093:50228",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 49093,
+          "end": 50228,
+          "score": 12.526479411876796
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:1731:2772",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 1731,
+          "end": 2772,
+          "score": 12.498946900004858
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:17592:18753",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 17592,
+          "end": 18753,
+          "score": 12.45501289633643
+        },
+        {
+          "passage_id": "sc-e091b892fd595c25:3428:4450",
+          "document_id": "sc-e091b892fd595c25",
+          "start": 3428,
+          "end": 4450,
+          "score": 12.370123331869276
+        },
+        {
+          "passage_id": "sc-e81b93f8b137786f:3384:4459",
+          "document_id": "sc-e81b93f8b137786f",
+          "start": 3384,
+          "end": 4459,
+          "score": 12.033063252897481
+        }
+      ]
+    },
+    {
+      "query_id": "Q07",
+      "question": "Does impossibility under Section 56 mean only physical or literal impossibility?",
+      "method": "dense",
+      "recall@5": 0.0,
+      "mrr@5": 0,
+      "results": [
+        {
+          "passage_id": "sc-8fcec41b4f558d04:877:1930",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 877,
+          "end": 1930,
+          "score": 0.6349208950996399
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:61338:62387",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 61338,
+          "end": 62387,
+          "score": 0.6082496047019958
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:26764:27781",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 26764,
+          "end": 27781,
+          "score": 0.588028609752655
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:15053:16103",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 15053,
+          "end": 16103,
+          "score": 0.5764379501342773
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:28433:29506",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 28433,
+          "end": 29506,
+          "score": 0.5748425126075745
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:20201:21234",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 20201,
+          "end": 21234,
+          "score": 0.5745049715042114
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:20923:21992",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 20923,
+          "end": 21992,
+          "score": 0.571831226348877
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:63018:64122",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 63018,
+          "end": 64122,
+          "score": 0.5714671611785889
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:19388:20399",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 19388,
+          "end": 20399,
+          "score": 0.5707032680511475
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:53554:54648",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 53554,
+          "end": 54648,
+          "score": 0.5602027177810669
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:30973:32044",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 30973,
+          "end": 32044,
+          "score": 0.5547442436218262
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:14820:15857",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 14820,
+          "end": 15857,
+          "score": 0.5378134250640869
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:62159:63258",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 62159,
+          "end": 63258,
+          "score": 0.5318291783332825
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:15892:16964",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 15892,
+          "end": 16964,
+          "score": 0.5211206674575806
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:26910:28009",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 26910,
+          "end": 28009,
+          "score": 0.5177431702613831
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:13120:14187",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 13120,
+          "end": 14187,
+          "score": 0.517647385597229
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:39749:40808",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 39749,
+          "end": 40808,
+          "score": 0.5164129137992859
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:44797:45919",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 44797,
+          "end": 45919,
+          "score": 0.5033329129219055
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:65691:66731",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 65691,
+          "end": 66731,
+          "score": 0.4995401203632355
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:7942:9026",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 7942,
+          "end": 9026,
+          "score": 0.49340513348579407
+        }
+      ]
+    },
+    {
+      "query_id": "Q07",
+      "question": "Does impossibility under Section 56 mean only physical or literal impossibility?",
+      "method": "hybrid",
+      "recall@5": 0.0,
+      "mrr@5": 0,
+      "results": [
+        {
+          "passage_id": "sc-8fcec41b4f558d04:877:1930",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 877,
+          "end": 1930,
+          "score": 0.03278688524590164
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:26764:27781",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 26764,
+          "end": 27781,
+          "score": 0.03200204813108039
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:20201:21234",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 20201,
+          "end": 21234,
+          "score": 0.030536130536130537
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:19388:20399",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 19388,
+          "end": 20399,
+          "score": 0.030117753623188408
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:61338:62387",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 61338,
+          "end": 62387,
+          "score": 0.030017921146953404
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:63018:64122",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 63018,
+          "end": 64122,
+          "score": 0.028790389395194696
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:20923:21992",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 20923,
+          "end": 21992,
+          "score": 0.028258706467661692
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:62159:63258",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 62159,
+          "end": 63258,
+          "score": 0.02819138376017471
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:53554:54648",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 53554,
+          "end": 54648,
+          "score": 0.027799227799227798
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:14820:15857",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 14820,
+          "end": 15857,
+          "score": 0.026234567901234566
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:27597:28633",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 27597,
+          "end": 28633,
+          "score": 0.026200135226504394
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:15053:16103",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 15053,
+          "end": 16103,
+          "score": 0.02582908163265306
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:0:1071",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 0,
+          "end": 1071,
+          "score": 0.025396825396825397
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:30973:32044",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 30973,
+          "end": 32044,
+          "score": 0.025320462098433298
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:58687:59779",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 58687,
+          "end": 59779,
+          "score": 0.023774930656452253
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:66532:67557",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 66532,
+          "end": 67557,
+          "score": 0.023676099747828524
+        },
+        {
+          "passage_id": "sc-03d72be4fab2889e:65691:66731",
+          "document_id": "sc-03d72be4fab2889e",
+          "start": 65691,
+          "end": 66731,
+          "score": 0.023647238837112255
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:16753:17796",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 16753,
+          "end": 17796,
+          "score": 0.023151515151515152
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:28433:29506",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 28433,
+          "end": 29506,
+          "score": 0.023018203170874926
+        },
+        {
+          "passage_id": "sc-8fcec41b4f558d04:15892:16964",
+          "document_id": "sc-8fcec41b4f558d04",
+          "start": 15892,
+          "end": 16964,
+          "score": 0.02285930790603688
+        }
+      ]
+    },
+    {
+      "query_id": "Q08",
+      "question": "What features distinguish an arbitration agreement from a different form of expert decision?",
+      "method": "sparse",
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "results": [
+        {
+          "passage_id": "sc-cda23a965265eca6:14569:15671",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 14569,
+          "end": 15671,
+          "score": 31.435642535193132
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:15441:16557",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 15441,
+          "end": 16557,
+          "score": 23.18974111268001
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:16341:17419",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 16341,
+          "end": 17419,
+          "score": 18.372471750662772
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:17222:18303",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 17222,
+          "end": 18303,
+          "score": 18.33566117011879
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:42212:43285",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 42212,
+          "end": 43285,
+          "score": 17.587859759376
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:20389:21406",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 20389,
+          "end": 21406,
+          "score": 16.616948922720155
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:13716:14770",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 13716,
+          "end": 14770,
+          "score": 16.393481014638706
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:10418:11421",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 10418,
+          "end": 11421,
+          "score": 16.335623208800264
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:18947:20015",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 18947,
+          "end": 20015,
+          "score": 15.407539076316025
+        },
+        {
+          "passage_id": "sc-649bcb272dd36a69:18392:19468",
+          "document_id": "sc-649bcb272dd36a69",
+          "start": 18392,
+          "end": 19468,
+          "score": 15.215458784404603
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:20640:21690",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 20640,
+          "end": 21690,
+          "score": 15.13045739810738
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:21471:22551",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 21471,
+          "end": 22551,
+          "score": 14.665680986240602
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:18092:19151",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 18092,
+          "end": 19151,
+          "score": 14.541598671397525
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:30802:31822",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 30802,
+          "end": 31822,
+          "score": 14.489691123181894
+        },
+        {
+          "passage_id": "sc-6bad088d09bc41c0:47630:48736",
+          "document_id": "sc-6bad088d09bc41c0",
+          "start": 47630,
+          "end": 48736,
+          "score": 14.061812585468443
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:43071:44086",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 43071,
+          "end": 44086,
+          "score": 14.049318466784344
+        },
+        {
+          "passage_id": "sc-4c4284c9c3e39208:1016:2112",
+          "document_id": "sc-4c4284c9c3e39208",
+          "start": 1016,
+          "end": 2112,
+          "score": 13.897041359778552
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:7738:8873",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 7738,
+          "end": 8873,
+          "score": 13.6291215272491
+        },
+        {
+          "passage_id": "sc-4c4284c9c3e39208:5274:6336",
+          "document_id": "sc-4c4284c9c3e39208",
+          "start": 5274,
+          "end": 6336,
+          "score": 13.6262980203648
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:18725:19746",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 18725,
+          "end": 19746,
+          "score": 13.567683276497862
+        }
+      ]
+    },
+    {
+      "query_id": "Q08",
+      "question": "What features distinguish an arbitration agreement from a different form of expert decision?",
+      "method": "dense",
+      "recall@5": 1.0,
+      "mrr@5": 0.3333333333333333,
+      "results": [
+        {
+          "passage_id": "sc-cda23a965265eca6:17222:18303",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 17222,
+          "end": 18303,
+          "score": 0.7309158444404602
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:20640:21690",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 20640,
+          "end": 21690,
+          "score": 0.720821738243103
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:14569:15671",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 14569,
+          "end": 15671,
+          "score": 0.6944841146469116
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:13716:14770",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 13716,
+          "end": 14770,
+          "score": 0.6826605796813965
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:21471:22551",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 21471,
+          "end": 22551,
+          "score": 0.6804697513580322
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:27393:28420",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 27393,
+          "end": 28420,
+          "score": 0.6798170804977417
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:18092:19151",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 18092,
+          "end": 19151,
+          "score": 0.6745901107788086
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:18947:20015",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 18947,
+          "end": 20015,
+          "score": 0.6710298657417297
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:15370:16405",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 15370,
+          "end": 16405,
+          "score": 0.6624934673309326
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:22352:23390",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 22352,
+          "end": 23390,
+          "score": 0.6605920791625977
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:16341:17419",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 16341,
+          "end": 17419,
+          "score": 0.6600117087364197
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:10418:11421",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 10418,
+          "end": 11421,
+          "score": 0.6594597101211548
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:15441:16557",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 15441,
+          "end": 16557,
+          "score": 0.6545737385749817
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:16214:17281",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 16214,
+          "end": 17281,
+          "score": 0.6499539017677307
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:20389:21406",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 20389,
+          "end": 21406,
+          "score": 0.6477103233337402
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:28215:29272",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 28215,
+          "end": 29272,
+          "score": 0.6421520113945007
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:11863:13003",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 11863,
+          "end": 13003,
+          "score": 0.6378561854362488
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:12045:13131",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 12045,
+          "end": 13131,
+          "score": 0.6287631988525391
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:13986:15065",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 13986,
+          "end": 15065,
+          "score": 0.6276006102561951
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:29969:30999",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 29969,
+          "end": 30999,
+          "score": 0.6255216002464294
+        }
+      ]
+    },
+    {
+      "query_id": "Q08",
+      "question": "What features distinguish an arbitration agreement from a different form of expert decision?",
+      "method": "hybrid",
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "results": [
+        {
+          "passage_id": "sc-cda23a965265eca6:14569:15671",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 14569,
+          "end": 15671,
+          "score": 0.032266458495966696
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:17222:18303",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 17222,
+          "end": 18303,
+          "score": 0.032018442622950824
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:13716:14770",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 13716,
+          "end": 14770,
+          "score": 0.03055037313432836
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:20640:21690",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 20640,
+          "end": 21690,
+          "score": 0.03021353930031804
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:16341:17419",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 16341,
+          "end": 17419,
+          "score": 0.029957522915269395
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:15441:16557",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 15441,
+          "end": 16557,
+          "score": 0.029827662395050816
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:21471:22551",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 21471,
+          "end": 22551,
+          "score": 0.029273504273504274
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:18947:20015",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 18947,
+          "end": 20015,
+          "score": 0.02919863597612958
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:18092:19151",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 18092,
+          "end": 19151,
+          "score": 0.02862400327131466
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:10418:11421",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 10418,
+          "end": 11421,
+          "score": 0.028594771241830064
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:20389:21406",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 20389,
+          "end": 21406,
+          "score": 0.028484848484848488
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:15370:16405",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 15370,
+          "end": 16405,
+          "score": 0.026397515527950312
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:42212:43285",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 42212,
+          "end": 43285,
+          "score": 0.025693893735130847
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:30802:31822",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 30802,
+          "end": 31822,
+          "score": 0.025561706284597852
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:28215:29272",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 28215,
+          "end": 29272,
+          "score": 0.025503573749187783
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:22352:23390",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 22352,
+          "end": 23390,
+          "score": 0.02481203007518797
+        },
+        {
+          "passage_id": "sc-f779aac6b4d00d4a:18725:19746",
+          "document_id": "sc-f779aac6b4d00d4a",
+          "start": 18725,
+          "end": 19746,
+          "score": 0.02426470588235294
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:43071:44086",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 43071,
+          "end": 44086,
+          "score": 0.02402745995423341
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:29067:30167",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 29067,
+          "end": 30167,
+          "score": 0.023959827833572454
+        },
+        {
+          "passage_id": "sc-cda23a965265eca6:11863:13003",
+          "document_id": "sc-cda23a965265eca6",
+          "start": 11863,
+          "end": 13003,
+          "score": 0.023856578204404292
+        }
+      ]
+    },
+    {
+      "query_id": "Q09",
+      "question": "In the supplied Indian Contract Act extract, what compensation does Section 74 describe when a contract names a penalty or a sum payable on breach?",
+      "method": "sparse",
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "results": [
+        {
+          "passage_id": "statute-contract-extract:11758:12801",
+          "document_id": "statute-contract-extract",
+          "start": 11758,
+          "end": 12801,
+          "score": 34.088596650613965
+        },
+        {
+          "passage_id": "statute-contract-extract:1630:2699",
+          "document_id": "statute-contract-extract",
+          "start": 1630,
+          "end": 2699,
+          "score": 25.346063019466342
+        },
+        {
+          "passage_id": "statute-contract-extract:12591:13616",
+          "document_id": "statute-contract-extract",
+          "start": 12591,
+          "end": 13616,
+          "score": 23.157957620298852
+        },
+        {
+          "passage_id": "statute-contract-extract:8733:9650",
+          "document_id": "statute-contract-extract",
+          "start": 8733,
+          "end": 9650,
+          "score": 21.420998001573405
+        },
+        {
+          "passage_id": "statute-contract-extract:14266:15242",
+          "document_id": "statute-contract-extract",
+          "start": 14266,
+          "end": 15242,
+          "score": 20.754015924813665
+        },
+        {
+          "passage_id": "statute-contract-extract:13410:14447",
+          "document_id": "statute-contract-extract",
+          "start": 13410,
+          "end": 14447,
+          "score": 19.864578950255986
+        },
+        {
+          "passage_id": "statute-contract-extract:4937:5889",
+          "document_id": "statute-contract-extract",
+          "start": 4937,
+          "end": 5889,
+          "score": 19.794896739628964
+        },
+        {
+          "passage_id": "statute-contract-extract:15056:16138",
+          "document_id": "statute-contract-extract",
+          "start": 15056,
+          "end": 16138,
+          "score": 19.742970415870325
+        },
+        {
+          "passage_id": "statute-contract-extract:2463:3599",
+          "document_id": "statute-contract-extract",
+          "start": 2463,
+          "end": 3599,
+          "score": 18.807408593200655
+        },
+        {
+          "passage_id": "statute-contract-extract:8000:8911",
+          "document_id": "statute-contract-extract",
+          "start": 8000,
+          "end": 8911,
+          "score": 18.586962539086898
+        },
+        {
+          "passage_id": "statute-contract-extract:3415:4382",
+          "document_id": "statute-contract-extract",
+          "start": 3415,
+          "end": 4382,
+          "score": 15.909516864630328
+        },
+        {
+          "passage_id": "statute-contract-extract:0:997",
+          "document_id": "statute-contract-extract",
+          "start": 0,
+          "end": 997,
+          "score": 15.418475921370536
+        },
+        {
+          "passage_id": "statute-contract-extract:9486:10397",
+          "document_id": "statute-contract-extract",
+          "start": 9486,
+          "end": 10397,
+          "score": 14.839382550931935
+        },
+        {
+          "passage_id": "statute-contract-extract:4184:5103",
+          "document_id": "statute-contract-extract",
+          "start": 4184,
+          "end": 5103,
+          "score": 14.458436230022821
+        },
+        {
+          "passage_id": "statute-contract-extract:15907:17073",
+          "document_id": "statute-contract-extract",
+          "start": 15907,
+          "end": 17073,
+          "score": 14.277019858509469
+        },
+        {
+          "passage_id": "statute-contract-extract:5703:6650",
+          "document_id": "statute-contract-extract",
+          "start": 5703,
+          "end": 6650,
+          "score": 13.556286244706437
+        },
+        {
+          "passage_id": "statute-contract-extract:6453:7431",
+          "document_id": "statute-contract-extract",
+          "start": 6453,
+          "end": 7431,
+          "score": 12.390390286359482
+        },
+        {
+          "passage_id": "statute-contract-extract:10980:11941",
+          "document_id": "statute-contract-extract",
+          "start": 10980,
+          "end": 11941,
+          "score": 10.111632705144656
+        },
+        {
+          "passage_id": "statute-limitation-extract:1663:2725",
+          "document_id": "statute-limitation-extract",
+          "start": 1663,
+          "end": 2725,
+          "score": 9.844035332029968
+        },
+        {
+          "passage_id": "statute-contract-extract:830:1832",
+          "document_id": "statute-contract-extract",
+          "start": 830,
+          "end": 1832,
+          "score": 9.193228848887667
+        }
+      ]
+    },
+    {
+      "query_id": "Q09",
+      "question": "In the supplied Indian Contract Act extract, what compensation does Section 74 describe when a contract names a penalty or a sum payable on breach?",
+      "method": "dense",
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "results": [
+        {
+          "passage_id": "statute-contract-extract:11758:12801",
+          "document_id": "statute-contract-extract",
+          "start": 11758,
+          "end": 12801,
+          "score": 0.8438557386398315
+        },
+        {
+          "passage_id": "statute-contract-extract:1630:2699",
+          "document_id": "statute-contract-extract",
+          "start": 1630,
+          "end": 2699,
+          "score": 0.7440261244773865
+        },
+        {
+          "passage_id": "statute-contract-extract:2463:3599",
+          "document_id": "statute-contract-extract",
+          "start": 2463,
+          "end": 3599,
+          "score": 0.726262092590332
+        },
+        {
+          "passage_id": "statute-contract-extract:15056:16138",
+          "document_id": "statute-contract-extract",
+          "start": 15056,
+          "end": 16138,
+          "score": 0.7012217044830322
+        },
+        {
+          "passage_id": "statute-contract-extract:14266:15242",
+          "document_id": "statute-contract-extract",
+          "start": 14266,
+          "end": 15242,
+          "score": 0.6354504823684692
+        },
+        {
+          "passage_id": "statute-contract-extract:8733:9650",
+          "document_id": "statute-contract-extract",
+          "start": 8733,
+          "end": 9650,
+          "score": 0.598311185836792
+        },
+        {
+          "passage_id": "statute-contract-extract:12591:13616",
+          "document_id": "statute-contract-extract",
+          "start": 12591,
+          "end": 13616,
+          "score": 0.5832228660583496
+        },
+        {
+          "passage_id": "statute-contract-extract:8000:8911",
+          "document_id": "statute-contract-extract",
+          "start": 8000,
+          "end": 8911,
+          "score": 0.5704343318939209
+        },
+        {
+          "passage_id": "statute-contract-extract:6453:7431",
+          "document_id": "statute-contract-extract",
+          "start": 6453,
+          "end": 7431,
+          "score": 0.5465561151504517
+        },
+        {
+          "passage_id": "statute-contract-extract:4184:5103",
+          "document_id": "statute-contract-extract",
+          "start": 4184,
+          "end": 5103,
+          "score": 0.5317481756210327
+        },
+        {
+          "passage_id": "statute-contract-extract:3415:4382",
+          "document_id": "statute-contract-extract",
+          "start": 3415,
+          "end": 4382,
+          "score": 0.5069124102592468
+        },
+        {
+          "passage_id": "statute-contract-extract:5703:6650",
+          "document_id": "statute-contract-extract",
+          "start": 5703,
+          "end": 6650,
+          "score": 0.5009503364562988
+        },
+        {
+          "passage_id": "statute-contract-extract:13410:14447",
+          "document_id": "statute-contract-extract",
+          "start": 13410,
+          "end": 14447,
+          "score": 0.47905460000038147
+        },
+        {
+          "passage_id": "statute-contract-extract:10980:11941",
+          "document_id": "statute-contract-extract",
+          "start": 10980,
+          "end": 11941,
+          "score": 0.4586479961872101
+        },
+        {
+          "passage_id": "statute-contract-extract:15907:17073",
+          "document_id": "statute-contract-extract",
+          "start": 15907,
+          "end": 17073,
+          "score": 0.4367886185646057
+        },
+        {
+          "passage_id": "statute-contract-extract:16853:17617",
+          "document_id": "statute-contract-extract",
+          "start": 16853,
+          "end": 17617,
+          "score": 0.43364417552948
+        },
+        {
+          "passage_id": "statute-contract-extract:4937:5889",
+          "document_id": "statute-contract-extract",
+          "start": 4937,
+          "end": 5889,
+          "score": 0.4315505027770996
+        },
+        {
+          "passage_id": "statute-contract-extract:7249:8176",
+          "document_id": "statute-contract-extract",
+          "start": 7249,
+          "end": 8176,
+          "score": 0.42998433113098145
+        },
+        {
+          "passage_id": "statute-contract-extract:10236:11162",
+          "document_id": "statute-contract-extract",
+          "start": 10236,
+          "end": 11162,
+          "score": 0.41716697812080383
+        },
+        {
+          "passage_id": "statute-contract-extract:830:1832",
+          "document_id": "statute-contract-extract",
+          "start": 830,
+          "end": 1832,
+          "score": 0.41034966707229614
+        }
+      ]
+    },
+    {
+      "query_id": "Q09",
+      "question": "In the supplied Indian Contract Act extract, what compensation does Section 74 describe when a contract names a penalty or a sum payable on breach?",
+      "method": "hybrid",
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "results": [
+        {
+          "passage_id": "statute-contract-extract:11758:12801",
+          "document_id": "statute-contract-extract",
+          "start": 11758,
+          "end": 12801,
+          "score": 0.03278688524590164
+        },
+        {
+          "passage_id": "statute-contract-extract:1630:2699",
+          "document_id": "statute-contract-extract",
+          "start": 1630,
+          "end": 2699,
+          "score": 0.03225806451612903
+        },
+        {
+          "passage_id": "statute-contract-extract:12591:13616",
+          "document_id": "statute-contract-extract",
+          "start": 12591,
+          "end": 13616,
+          "score": 0.030798389007344232
+        },
+        {
+          "passage_id": "statute-contract-extract:8733:9650",
+          "document_id": "statute-contract-extract",
+          "start": 8733,
+          "end": 9650,
+          "score": 0.030776515151515152
+        },
+        {
+          "passage_id": "statute-contract-extract:14266:15242",
+          "document_id": "statute-contract-extract",
+          "start": 14266,
+          "end": 15242,
+          "score": 0.03076923076923077
+        },
+        {
+          "passage_id": "statute-contract-extract:2463:3599",
+          "document_id": "statute-contract-extract",
+          "start": 2463,
+          "end": 3599,
+          "score": 0.03036576949620428
+        },
+        {
+          "passage_id": "statute-contract-extract:15056:16138",
+          "document_id": "statute-contract-extract",
+          "start": 15056,
+          "end": 16138,
+          "score": 0.030330882352941176
+        },
+        {
+          "passage_id": "statute-contract-extract:8000:8911",
+          "document_id": "statute-contract-extract",
+          "start": 8000,
+          "end": 8911,
+          "score": 0.028991596638655463
+        },
+        {
+          "passage_id": "statute-contract-extract:13410:14447",
+          "document_id": "statute-contract-extract",
+          "start": 13410,
+          "end": 14447,
+          "score": 0.028850145288501453
+        },
+        {
+          "passage_id": "statute-contract-extract:3415:4382",
+          "document_id": "statute-contract-extract",
+          "start": 3415,
+          "end": 4382,
+          "score": 0.028169014084507043
+        },
+        {
+          "passage_id": "statute-contract-extract:4937:5889",
+          "document_id": "statute-contract-extract",
+          "start": 4937,
+          "end": 5889,
+          "score": 0.027912386121341344
+        },
+        {
+          "passage_id": "statute-contract-extract:4184:5103",
+          "document_id": "statute-contract-extract",
+          "start": 4184,
+          "end": 5103,
+          "score": 0.027799227799227798
+        },
+        {
+          "passage_id": "statute-contract-extract:6453:7431",
+          "document_id": "statute-contract-extract",
+          "start": 6453,
+          "end": 7431,
+          "score": 0.027479766610201392
+        },
+        {
+          "passage_id": "statute-contract-extract:5703:6650",
+          "document_id": "statute-contract-extract",
+          "start": 5703,
+          "end": 6650,
+          "score": 0.027046783625730993
+        },
+        {
+          "passage_id": "statute-contract-extract:15907:17073",
+          "document_id": "statute-contract-extract",
+          "start": 15907,
+          "end": 17073,
+          "score": 0.02666666666666667
+        },
+        {
+          "passage_id": "statute-contract-extract:10980:11941",
+          "document_id": "statute-contract-extract",
+          "start": 10980,
+          "end": 11941,
+          "score": 0.026334026334026334
+        },
+        {
+          "passage_id": "statute-contract-extract:0:997",
+          "document_id": "statute-contract-extract",
+          "start": 0,
+          "end": 997,
+          "score": 0.0260840108401084
+        },
+        {
+          "passage_id": "statute-contract-extract:9486:10397",
+          "document_id": "statute-contract-extract",
+          "start": 9486,
+          "end": 10397,
+          "score": 0.02604430914933198
+        },
+        {
+          "passage_id": "statute-contract-extract:16853:17617",
+          "document_id": "statute-contract-extract",
+          "start": 16853,
+          "end": 17617,
+          "score": 0.025353016688061617
+        },
+        {
+          "passage_id": "statute-contract-extract:7249:8176",
+          "document_id": "statute-contract-extract",
+          "start": 7249,
+          "end": 8176,
+          "score": 0.0251661918328585
+        }
+      ]
+    },
+    {
+      "query_id": "Q10",
+      "question": "Does a disputed no-dues certificate prevent further payment claims or arbitration?",
+      "method": "sparse",
+      "recall@5": 0.0,
+      "mrr@5": 0,
+      "results": [
+        {
+          "passage_id": "sc-d49d61fc4803b680:5353:6501",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 5353,
+          "end": 6501,
+          "score": 29.626094810769484
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:60269:61385",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 60269,
+          "end": 61385,
+          "score": 20.813968175833406
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:4442:5578",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 4442,
+          "end": 5578,
+          "score": 20.679632382060017
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:6288:7334",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 6288,
+          "end": 7334,
+          "score": 20.30319267666403
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:30508:31567",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 30508,
+          "end": 31567,
+          "score": 18.8258221010891
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:14844:15892",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 14844,
+          "end": 15892,
+          "score": 17.510195351976837
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:48325:49394",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 48325,
+          "end": 49394,
+          "score": 17.349748134002745
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:51853:52893",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 51853,
+          "end": 52893,
+          "score": 16.099261315057202
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:14433:15505",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 14433,
+          "end": 15505,
+          "score": 15.852178334382021
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:29518:30609",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 29518,
+          "end": 30609,
+          "score": 15.382995683586993
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:61151:62245",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 61151,
+          "end": 62245,
+          "score": 15.273239118948025
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:48804:49910",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 48804,
+          "end": 49910,
+          "score": 15.226713916141753
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:53510:54577",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 53510,
+          "end": 54577,
+          "score": 15.128564926002383
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:45355:46414",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 45355,
+          "end": 46414,
+          "score": 14.98775311730363
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:34990:36123",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 34990,
+          "end": 36123,
+          "score": 14.754149653277645
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:12674:13742",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 12674,
+          "end": 13742,
+          "score": 14.749425988840878
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:89453:90520",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 89453,
+          "end": 90520,
+          "score": 14.664693036747243
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:35906:37036",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 35906,
+          "end": 37036,
+          "score": 14.326108418166916
+        },
+        {
+          "passage_id": "sc-7d10951f74793108:44322:45445",
+          "document_id": "sc-7d10951f74793108",
+          "start": 44322,
+          "end": 45445,
+          "score": 14.123149808152721
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:18210:19220",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 18210,
+          "end": 19220,
+          "score": 14.122079050175065
+        }
+      ]
+    },
+    {
+      "query_id": "Q10",
+      "question": "Does a disputed no-dues certificate prevent further payment claims or arbitration?",
+      "method": "dense",
+      "recall@5": 0.0,
+      "mrr@5": 0,
+      "results": [
+        {
+          "passage_id": "sc-d49d61fc4803b680:6288:7334",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 6288,
+          "end": 7334,
+          "score": 0.7098690271377563
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:30508:31567",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 30508,
+          "end": 31567,
+          "score": 0.6742349863052368
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:48804:49910",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 48804,
+          "end": 49910,
+          "score": 0.6618404388427734
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:61151:62245",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 61151,
+          "end": 62245,
+          "score": 0.6514049768447876
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:45355:46414",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 45355,
+          "end": 46414,
+          "score": 0.6310581564903259
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:14181:15288",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 14181,
+          "end": 15288,
+          "score": 0.6251792907714844
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:10949:12026",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 10949,
+          "end": 12026,
+          "score": 0.623019814491272
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:35906:37036",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 35906,
+          "end": 37036,
+          "score": 0.6219450235366821
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:60269:61385",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 60269,
+          "end": 61385,
+          "score": 0.6192055940628052
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:12674:13742",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 12674,
+          "end": 13742,
+          "score": 0.6158880591392517
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:18210:19220",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 18210,
+          "end": 19220,
+          "score": 0.6097650527954102
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:42008:43025",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 42008,
+          "end": 43025,
+          "score": 0.6092288494110107
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:14433:15505",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 14433,
+          "end": 15505,
+          "score": 0.6075326204299927
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:53510:54577",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 53510,
+          "end": 54577,
+          "score": 0.6064835786819458
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:13539:14649",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 13539,
+          "end": 14649,
+          "score": 0.6046459078788757
+        },
+        {
+          "passage_id": "sc-4c4284c9c3e39208:1902:2911",
+          "document_id": "sc-4c4284c9c3e39208",
+          "start": 1902,
+          "end": 2911,
+          "score": 0.6026440858840942
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:42812:43901",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 42812,
+          "end": 43901,
+          "score": 0.6009805202484131
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:34990:36123",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 34990,
+          "end": 36123,
+          "score": 0.5979800224304199
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:9239:10295",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 9239,
+          "end": 10295,
+          "score": 0.5935176610946655
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:19001:20094",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 19001,
+          "end": 20094,
+          "score": 0.591707706451416
+        }
+      ]
+    },
+    {
+      "query_id": "Q10",
+      "question": "Does a disputed no-dues certificate prevent further payment claims or arbitration?",
+      "method": "hybrid",
+      "recall@5": 0.0,
+      "mrr@5": 0,
+      "results": [
+        {
+          "passage_id": "sc-d49d61fc4803b680:6288:7334",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 6288,
+          "end": 7334,
+          "score": 0.032018442622950824
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:30508:31567",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 30508,
+          "end": 31567,
+          "score": 0.0315136476426799
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:60269:61385",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 60269,
+          "end": 61385,
+          "score": 0.030621785881252923
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:48804:49910",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 48804,
+          "end": 49910,
+          "score": 0.02976190476190476
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:61151:62245",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 61151,
+          "end": 62245,
+          "score": 0.029709507042253523
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:45355:46414",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 45355,
+          "end": 46414,
+          "score": 0.0288981288981289
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:5353:6501",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 5353,
+          "end": 6501,
+          "score": 0.028298204527712725
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:14433:15505",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 14433,
+          "end": 15505,
+          "score": 0.02819138376017471
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:35906:37036",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 35906,
+          "end": 37036,
+          "score": 0.027526395173453996
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:12674:13742",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 12674,
+          "end": 13742,
+          "score": 0.027443609022556388
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:53510:54577",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 53510,
+          "end": 54577,
+          "score": 0.027212143650499815
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:18210:19220",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 18210,
+          "end": 19220,
+          "score": 0.02658450704225352
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:34990:36123",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 34990,
+          "end": 36123,
+          "score": 0.026153846153846153
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:14844:15892",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 14844,
+          "end": 15892,
+          "score": 0.025252525252525256
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:4442:5578",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 4442,
+          "end": 5578,
+          "score": 0.024276377217553685
+        },
+        {
+          "passage_id": "sc-ab2a746e4d3deaf9:42008:43025",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "start": 42008,
+          "end": 43025,
+          "score": 0.02419816723940435
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:29518:30609",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 29518,
+          "end": 30609,
+          "score": 0.023994452149791956
+        },
+        {
+          "passage_id": "sc-abaf0e20b5b849c1:48325:49394",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "start": 48325,
+          "end": 49394,
+          "score": 0.023934382143337367
+        },
+        {
+          "passage_id": "sc-efbf193a24e75f12:10949:12026",
+          "document_id": "sc-efbf193a24e75f12",
+          "start": 10949,
+          "end": 12026,
+          "score": 0.02325870646766169
+        },
+        {
+          "passage_id": "sc-d49d61fc4803b680:19001:20094",
+          "document_id": "sc-d49d61fc4803b680",
+          "start": 19001,
+          "end": 20094,
+          "score": 0.023138297872340424
+        }
+      ]
+    }
+  ],
+  "graph_records": [
+    "sc-796c056cd27c4167",
+    "sc-2438a5933b0f5db1",
+    "statute-contract-extract",
+    "sc-26aa2adfaf277f30",
+    "sc-7e4e483983b04ca5",
+    "statute-limitation-extract",
+    "statute-arbitration-extract",
+    "sc-012e230ed552c956",
+    "sc-02cb57b113ddae02",
+    "sc-03d72be4fab2889e",
+    "sc-04aa1bcb8d622040",
+    "sc-053834f2b5372087"
+  ],
+  "graph_averages": {
+    "False": {
+      "recall@5": 1.0,
+      "mrr@5": 0.8333333333333334
+    },
+    "True": {
+      "recall@5": 1.0,
+      "mrr@5": 0.8333333333333334
+    }
+  },
+  "graph_tests": [
+    {
+      "query_id": "Q01",
+      "enabled": false,
+      "recall@5": 1.0,
+      "mrr@5": 0.5,
+      "results": [
+        {
+          "passage_id": "sc-26aa2adfaf277f30:7505:8551",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 7505,
+          "end": 8551,
+          "score": 0.032018442622950824
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:23315:24393",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 23315,
+          "end": 24393,
+          "score": 0.031544957774465976
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:10926:11941",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 10926,
+          "end": 11941,
+          "score": 0.0315136476426799
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:60201:61287",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 60201,
+          "end": 61287,
+          "score": 0.03021353930031804
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:25024:26079",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 25024,
+          "end": 26079,
+          "score": 0.03007688828584351
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:29182:30251",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 29182,
+          "end": 30251,
+          "score": 0.029211087420042643
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:80129:81150",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 80129,
+          "end": 81150,
+          "score": 0.02877846790890269
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:26694:27718",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 26694,
+          "end": 27718,
+          "score": 0.028373015873015873
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:59402:60416",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 59402,
+          "end": 60416,
+          "score": 0.027777777777777776
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:8330:9426",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 8330,
+          "end": 9426,
+          "score": 0.027692895339954164
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:61085:62126",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 61085,
+          "end": 62126,
+          "score": 0.026860955056179775
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:5891:6899",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 5891,
+          "end": 6899,
+          "score": 0.026856524873828405
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:10094:11089",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 10094,
+          "end": 11089,
+          "score": 0.026754075124025514
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:65238:66322",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 65238,
+          "end": 66322,
+          "score": 0.02667140825035562
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:11744:12778",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 11744,
+          "end": 12778,
+          "score": 0.02651914295749912
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:28326:29384",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 28326,
+          "end": 29384,
+          "score": 0.0264301860545992
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:6698:7687",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 6698,
+          "end": 7687,
+          "score": 0.0259915611814346
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:86913:87939",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 86913,
+          "end": 87939,
+          "score": 0.025728708679368183
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:56922:57936",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 56922,
+          "end": 57936,
+          "score": 0.025478740668614087
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:21574:22688",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 21574,
+          "end": 22688,
+          "score": 0.02528560548362529
+        }
+      ],
+      "paths": []
+    },
+    {
+      "query_id": "Q01",
+      "enabled": true,
+      "recall@5": 1.0,
+      "mrr@5": 0.5,
+      "results": [
+        {
+          "passage_id": "sc-26aa2adfaf277f30:7505:8551",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 7505,
+          "end": 8551,
+          "score": 0.032018442622950824
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:23315:24393",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 23315,
+          "end": 24393,
+          "score": 0.031544957774465976
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:10926:11941",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 10926,
+          "end": 11941,
+          "score": 0.0315136476426799
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:60201:61287",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 60201,
+          "end": 61287,
+          "score": 0.03021353930031804
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:25024:26079",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 25024,
+          "end": 26079,
+          "score": 0.03007688828584351
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:29182:30251",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 29182,
+          "end": 30251,
+          "score": 0.029211087420042643
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:80129:81150",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 80129,
+          "end": 81150,
+          "score": 0.02877846790890269
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:26694:27718",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 26694,
+          "end": 27718,
+          "score": 0.028373015873015873
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:59402:60416",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 59402,
+          "end": 60416,
+          "score": 0.027777777777777776
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:8330:9426",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 8330,
+          "end": 9426,
+          "score": 0.027692895339954164
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:61085:62126",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 61085,
+          "end": 62126,
+          "score": 0.026860955056179775
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:5891:6899",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 5891,
+          "end": 6899,
+          "score": 0.026856524873828405
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:10094:11089",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 10094,
+          "end": 11089,
+          "score": 0.026754075124025514
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:65238:66322",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 65238,
+          "end": 66322,
+          "score": 0.02667140825035562
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:11744:12778",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 11744,
+          "end": 12778,
+          "score": 0.02651914295749912
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:28326:29384",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 28326,
+          "end": 29384,
+          "score": 0.0264301860545992
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:6698:7687",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 6698,
+          "end": 7687,
+          "score": 0.0259915611814346
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:86913:87939",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 86913,
+          "end": 87939,
+          "score": 0.025728708679368183
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:56922:57936",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 56922,
+          "end": 57936,
+          "score": 0.025478740668614087
+        },
+        {
+          "passage_id": "sc-796c056cd27c4167:21574:22688",
+          "document_id": "sc-796c056cd27c4167",
+          "start": 21574,
+          "end": 22688,
+          "score": 0.02528560548362529
+        }
+      ],
+      "paths": [
+        {
+          "section": "Contract-related section 74",
+          "seed": {
+            "passage_id": "sc-26aa2adfaf277f30:7505:8551",
+            "document_id": "sc-26aa2adfaf277f30",
+            "start": 7505,
+            "end": 8551,
+            "text": "to be paid in case of breach, and (ii) where the contract contains any other stipulation by way of penalty.... The measure of damages in the case of breach of a stipulation by way of penalty is by Section 74 reasonable compensation not exceeding the penalty stipulated for. The Court also observed: \"It was urged that the section deals in terms with the right to receive from the party who has broken the contract reasonable compensation and not the right to forfeit what has already been received by the party aggrieved. There is however no warrant for the assumption made by some of the High Courts in India, that Section 74 applies only to cases where the aggrieved party is seeking to receive some amount on breach of contract and not to cases whereupon breach of contract an amount received under the contract is sought to be forfeited. In our judgment the expression \"the contract contains any other stipulation by way of penalty\" comprehensively applies to every covenant involving a penalty whether it is for payment on breach of contract",
+            "text_sha256": "26aa2adfaf277f30a7d9c08fbe96f90501bea5d62607e1e24d4e666954f230e8",
+            "court": "Supreme Court of India",
+            "decision_date": "1969-08-19",
+            "document_type": "judgment",
+            "title": "Maula Bux vs Union Of India (Uoi)",
+            "score": 23.159281219558558,
+            "index": 1577
+          },
+          "destination": {
+            "passage_id": "sc-796c056cd27c4167:23315:24393",
+            "document_id": "sc-796c056cd27c4167",
+            "start": 23315,
+            "end": 24393,
+            "text": "penalty. We are in the present case not concerned to decide whether a covenant of forfeiture of deposit for due performance of a contract falls within the first class. The measure of damages in the case of breach of a stipulation by way of penalty is by s. 74 reasonable compensation not exceeding the penalty stipulated for. In assessing damages the Court has, subject to the limit of the penalty stipulated, jurisdiction to award such compensation as it deems reasonable having regard to all the circumstances of tile case. jurisdiction of the Court to award compensation in case of breach of contract is unqualified except as to the maximum stipulated; but compensation has to be reasonable, and that imposes upon the Court duty to award compensation according, to settled principles. The section undoubtedly says that the aggrieved party is entitled to receive compensation from the party who has broken the contract, whether or not actual damage or loss is proved to have been caused by the breach. Thereby it merely dispenses with proof of \"actual loss or damages\"; t does",
+            "text_sha256": "796c056cd27c41677f10ae6eca7d4372b42e7b8464ad9c05f0cc2c7609c52da6",
+            "court": "Supreme Court of India",
+            "decision_date": "1963-01-15",
+            "document_type": "judgment",
+            "title": "Fateh Chand vs Balkishan Das",
+            "score": 25.80114655774391,
+            "index": 3438
+          },
+          "query_mention": true
+        }
+      ]
+    },
+    {
+      "query_id": "Q03",
+      "enabled": false,
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "results": [
+        {
+          "passage_id": "sc-2438a5933b0f5db1:85188:86252",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 85188,
+          "end": 86252,
+          "score": 0.032266458495966696
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:86055:87134",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 86055,
+          "end": 87134,
+          "score": 0.03225806451612903
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:54356:55435",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 54356,
+          "end": 55435,
+          "score": 0.030330882352941176
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:58570:59597",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 58570,
+          "end": 59597,
+          "score": 0.030303030303030304
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:11714:12770",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 11714,
+          "end": 12770,
+          "score": 0.029850746268656716
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:79293:80348",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 79293,
+          "end": 80348,
+          "score": 0.02788769549651404
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:62724:63765",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 62724,
+          "end": 63765,
+          "score": 0.02782608695652174
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:15931:16973",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 15931,
+          "end": 16973,
+          "score": 0.027799227799227798
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:89453:90520",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 89453,
+          "end": 90520,
+          "score": 0.027526395173453996
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:86913:87939",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 86913,
+          "end": 87939,
+          "score": 0.02701252236135957
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:94494:95528",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 94494,
+          "end": 95528,
+          "score": 0.026856524873828405
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:48498:49521",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 48498,
+          "end": 49521,
+          "score": 0.026742734890354787
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:57720:58767",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 57720,
+          "end": 58767,
+          "score": 0.026144907723855092
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:55254:56330",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 55254,
+          "end": 56330,
+          "score": 0.025676937441643323
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:83507:84528",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 83507,
+          "end": 84528,
+          "score": 0.025481764612199396
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:87737:88792",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 87737,
+          "end": 88792,
+          "score": 0.025278219395866455
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:88592:89657",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 88592,
+          "end": 89657,
+          "score": 0.025
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:81800:82842",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 81800,
+          "end": 82842,
+          "score": 0.024934585193166076
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:45908:46999",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 45908,
+          "end": 46999,
+          "score": 0.024706420619185605
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:84339:85400",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 84339,
+          "end": 85400,
+          "score": 0.024634009009009007
+        }
+      ],
+      "paths": []
+    },
+    {
+      "query_id": "Q03",
+      "enabled": true,
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "results": [
+        {
+          "passage_id": "sc-2438a5933b0f5db1:85188:86252",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 85188,
+          "end": 86252,
+          "score": 0.032266458495966696
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:86055:87134",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 86055,
+          "end": 87134,
+          "score": 0.03225806451612903
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:54356:55435",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 54356,
+          "end": 55435,
+          "score": 0.030330882352941176
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:58570:59597",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 58570,
+          "end": 59597,
+          "score": 0.030303030303030304
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30:11714:12770",
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 11714,
+          "end": 12770,
+          "score": 0.029850746268656716
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:79293:80348",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 79293,
+          "end": 80348,
+          "score": 0.02788769549651404
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:62724:63765",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 62724,
+          "end": 63765,
+          "score": 0.02782608695652174
+        },
+        {
+          "passage_id": "sc-7e4e483983b04ca5:15931:16973",
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 15931,
+          "end": 16973,
+          "score": 0.027799227799227798
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:89453:90520",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 89453,
+          "end": 90520,
+          "score": 0.027526395173453996
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:86913:87939",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 86913,
+          "end": 87939,
+          "score": 0.02701252236135957
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:94494:95528",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 94494,
+          "end": 95528,
+          "score": 0.026856524873828405
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:48498:49521",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 48498,
+          "end": 49521,
+          "score": 0.026742734890354787
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:57720:58767",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 57720,
+          "end": 58767,
+          "score": 0.026144907723855092
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:55254:56330",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 55254,
+          "end": 56330,
+          "score": 0.025676937441643323
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:83507:84528",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 83507,
+          "end": 84528,
+          "score": 0.025481764612199396
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:87737:88792",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 87737,
+          "end": 88792,
+          "score": 0.025278219395866455
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:88592:89657",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 88592,
+          "end": 89657,
+          "score": 0.025
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:81800:82842",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 81800,
+          "end": 82842,
+          "score": 0.024934585193166076
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:45908:46999",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 45908,
+          "end": 46999,
+          "score": 0.024706420619185605
+        },
+        {
+          "passage_id": "sc-2438a5933b0f5db1:84339:85400",
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 84339,
+          "end": 85400,
+          "score": 0.024634009009009007
+        }
+      ],
+      "paths": [
+        {
+          "section": "Contract-related section 73",
+          "seed": null,
+          "destination": {
+            "passage_id": "sc-2438a5933b0f5db1:85188:86252",
+            "document_id": "sc-2438a5933b0f5db1",
+            "start": 85188,
+            "end": 86252,
+            "text": "consideration the aforesaid statement volunteered by the witness that shortage of casing pipes was only one of the several reasons and not the only reason which led to change in deployment of plan or redeployment of rigs Trident-II platform B-121. In our view, in such a contract, it would be difficult to prove exact loss or damage which the parties suffer because of the breach thereof. In such a situation, if the parties have pre-estimated such loss after clear understanding, it would be totally unjustified to arrive at the conclusion that party who has committed breach of the contract is not liable to pay compensation. It would be against the specific provisions of Section 73 and 74 of the Indian Contract Act. There was nothing on record that compensation contemplated by the parties was in any way unreasonable. It has been specifically mentioned that it was an agreed genuine pre-estimate of damages duly agreed by the parties. It was also mentioned that the liquidated damages are not by way of penalty. It was also provided in the contract that such",
+            "text_sha256": "2438a5933b0f5db1019b9a648ce6ac8723b2b3ccdff50b24d3da1825efd6f0db",
+            "court": "Supreme Court of India",
+            "decision_date": "2003-04-17",
+            "document_type": "judgment",
+            "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+            "score": 42.51069539323436,
+            "index": 1543
+          },
+          "query_mention": false
+        }
+      ]
+    },
+    {
+      "query_id": "Q09",
+      "enabled": false,
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "results": [
+        {
+          "passage_id": "statute-contract-extract:11758:12801",
+          "document_id": "statute-contract-extract",
+          "start": 11758,
+          "end": 12801,
+          "score": 0.03278688524590164
+        },
+        {
+          "passage_id": "statute-contract-extract:1630:2699",
+          "document_id": "statute-contract-extract",
+          "start": 1630,
+          "end": 2699,
+          "score": 0.03225806451612903
+        },
+        {
+          "passage_id": "statute-contract-extract:12591:13616",
+          "document_id": "statute-contract-extract",
+          "start": 12591,
+          "end": 13616,
+          "score": 0.030798389007344232
+        },
+        {
+          "passage_id": "statute-contract-extract:8733:9650",
+          "document_id": "statute-contract-extract",
+          "start": 8733,
+          "end": 9650,
+          "score": 0.030776515151515152
+        },
+        {
+          "passage_id": "statute-contract-extract:14266:15242",
+          "document_id": "statute-contract-extract",
+          "start": 14266,
+          "end": 15242,
+          "score": 0.03076923076923077
+        },
+        {
+          "passage_id": "statute-contract-extract:2463:3599",
+          "document_id": "statute-contract-extract",
+          "start": 2463,
+          "end": 3599,
+          "score": 0.03036576949620428
+        },
+        {
+          "passage_id": "statute-contract-extract:15056:16138",
+          "document_id": "statute-contract-extract",
+          "start": 15056,
+          "end": 16138,
+          "score": 0.030330882352941176
+        },
+        {
+          "passage_id": "statute-contract-extract:8000:8911",
+          "document_id": "statute-contract-extract",
+          "start": 8000,
+          "end": 8911,
+          "score": 0.028991596638655463
+        },
+        {
+          "passage_id": "statute-contract-extract:13410:14447",
+          "document_id": "statute-contract-extract",
+          "start": 13410,
+          "end": 14447,
+          "score": 0.028850145288501453
+        },
+        {
+          "passage_id": "statute-contract-extract:3415:4382",
+          "document_id": "statute-contract-extract",
+          "start": 3415,
+          "end": 4382,
+          "score": 0.028169014084507043
+        },
+        {
+          "passage_id": "statute-contract-extract:4937:5889",
+          "document_id": "statute-contract-extract",
+          "start": 4937,
+          "end": 5889,
+          "score": 0.027912386121341344
+        },
+        {
+          "passage_id": "statute-contract-extract:4184:5103",
+          "document_id": "statute-contract-extract",
+          "start": 4184,
+          "end": 5103,
+          "score": 0.027799227799227798
+        },
+        {
+          "passage_id": "statute-contract-extract:6453:7431",
+          "document_id": "statute-contract-extract",
+          "start": 6453,
+          "end": 7431,
+          "score": 0.027479766610201392
+        },
+        {
+          "passage_id": "statute-contract-extract:5703:6650",
+          "document_id": "statute-contract-extract",
+          "start": 5703,
+          "end": 6650,
+          "score": 0.027046783625730993
+        },
+        {
+          "passage_id": "statute-contract-extract:15907:17073",
+          "document_id": "statute-contract-extract",
+          "start": 15907,
+          "end": 17073,
+          "score": 0.02666666666666667
+        },
+        {
+          "passage_id": "statute-contract-extract:10980:11941",
+          "document_id": "statute-contract-extract",
+          "start": 10980,
+          "end": 11941,
+          "score": 0.026334026334026334
+        },
+        {
+          "passage_id": "statute-contract-extract:0:997",
+          "document_id": "statute-contract-extract",
+          "start": 0,
+          "end": 997,
+          "score": 0.0260840108401084
+        },
+        {
+          "passage_id": "statute-contract-extract:9486:10397",
+          "document_id": "statute-contract-extract",
+          "start": 9486,
+          "end": 10397,
+          "score": 0.02604430914933198
+        },
+        {
+          "passage_id": "statute-contract-extract:16853:17617",
+          "document_id": "statute-contract-extract",
+          "start": 16853,
+          "end": 17617,
+          "score": 0.025353016688061617
+        },
+        {
+          "passage_id": "statute-contract-extract:7249:8176",
+          "document_id": "statute-contract-extract",
+          "start": 7249,
+          "end": 8176,
+          "score": 0.0251661918328585
+        }
+      ],
+      "paths": []
+    },
+    {
+      "query_id": "Q09",
+      "enabled": true,
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "results": [
+        {
+          "passage_id": "statute-contract-extract:11758:12801",
+          "document_id": "statute-contract-extract",
+          "start": 11758,
+          "end": 12801,
+          "score": 0.03278688524590164
+        },
+        {
+          "passage_id": "statute-contract-extract:1630:2699",
+          "document_id": "statute-contract-extract",
+          "start": 1630,
+          "end": 2699,
+          "score": 0.03225806451612903
+        },
+        {
+          "passage_id": "statute-contract-extract:13410:14447",
+          "document_id": "statute-contract-extract",
+          "start": 13410,
+          "end": 14447,
+          "score": 0.028850145288501453
+        },
+        {
+          "passage_id": "statute-contract-extract:12591:13616",
+          "document_id": "statute-contract-extract",
+          "start": 12591,
+          "end": 13616,
+          "score": 0.030798389007344232
+        },
+        {
+          "passage_id": "statute-contract-extract:8733:9650",
+          "document_id": "statute-contract-extract",
+          "start": 8733,
+          "end": 9650,
+          "score": 0.030776515151515152
+        },
+        {
+          "passage_id": "statute-contract-extract:14266:15242",
+          "document_id": "statute-contract-extract",
+          "start": 14266,
+          "end": 15242,
+          "score": 0.03076923076923077
+        },
+        {
+          "passage_id": "statute-contract-extract:2463:3599",
+          "document_id": "statute-contract-extract",
+          "start": 2463,
+          "end": 3599,
+          "score": 0.03036576949620428
+        },
+        {
+          "passage_id": "statute-contract-extract:15056:16138",
+          "document_id": "statute-contract-extract",
+          "start": 15056,
+          "end": 16138,
+          "score": 0.030330882352941176
+        },
+        {
+          "passage_id": "statute-contract-extract:8000:8911",
+          "document_id": "statute-contract-extract",
+          "start": 8000,
+          "end": 8911,
+          "score": 0.028991596638655463
+        },
+        {
+          "passage_id": "statute-contract-extract:3415:4382",
+          "document_id": "statute-contract-extract",
+          "start": 3415,
+          "end": 4382,
+          "score": 0.028169014084507043
+        },
+        {
+          "passage_id": "statute-contract-extract:4937:5889",
+          "document_id": "statute-contract-extract",
+          "start": 4937,
+          "end": 5889,
+          "score": 0.027912386121341344
+        },
+        {
+          "passage_id": "statute-contract-extract:4184:5103",
+          "document_id": "statute-contract-extract",
+          "start": 4184,
+          "end": 5103,
+          "score": 0.027799227799227798
+        },
+        {
+          "passage_id": "statute-contract-extract:6453:7431",
+          "document_id": "statute-contract-extract",
+          "start": 6453,
+          "end": 7431,
+          "score": 0.027479766610201392
+        },
+        {
+          "passage_id": "statute-contract-extract:5703:6650",
+          "document_id": "statute-contract-extract",
+          "start": 5703,
+          "end": 6650,
+          "score": 0.027046783625730993
+        },
+        {
+          "passage_id": "statute-contract-extract:15907:17073",
+          "document_id": "statute-contract-extract",
+          "start": 15907,
+          "end": 17073,
+          "score": 0.02666666666666667
+        },
+        {
+          "passage_id": "statute-contract-extract:10980:11941",
+          "document_id": "statute-contract-extract",
+          "start": 10980,
+          "end": 11941,
+          "score": 0.026334026334026334
+        },
+        {
+          "passage_id": "statute-contract-extract:0:997",
+          "document_id": "statute-contract-extract",
+          "start": 0,
+          "end": 997,
+          "score": 0.0260840108401084
+        },
+        {
+          "passage_id": "statute-contract-extract:9486:10397",
+          "document_id": "statute-contract-extract",
+          "start": 9486,
+          "end": 10397,
+          "score": 0.02604430914933198
+        },
+        {
+          "passage_id": "statute-contract-extract:16853:17617",
+          "document_id": "statute-contract-extract",
+          "start": 16853,
+          "end": 17617,
+          "score": 0.025353016688061617
+        },
+        {
+          "passage_id": "statute-contract-extract:7249:8176",
+          "document_id": "statute-contract-extract",
+          "start": 7249,
+          "end": 8176,
+          "score": 0.0251661918328585
+        }
+      ],
+      "paths": [
+        {
+          "section": "Contract-related section 74",
+          "seed": null,
+          "destination": {
+            "passage_id": "statute-contract-extract:13410:14447",
+            "document_id": "statute-contract-extract",
+            "start": 13410,
+            "end": 14447,
+            "text": "recover from A such compensation, not exceeding Rs. 1,000, as the Court considers reasonable. \n(b)A contracts with B that, if Apractises as a surgeon within Calcutta, he will pay B Rs. 5,000. A practises as a surgeon in \nCalcutta. B is entitled to such compensation; not exceeding Rs. 5,000, as the Court considers reasonable. \n(c)A gives a recognizance binding him in a penalty of Rs. 500 to appear in Court on a certain day. He forfeits his \nrecognizance. He is liable to pay the whole penalty. \n                                                          \n1. Subs. by Act 6 of 1899, s. 4, for the first paragraph of s. 74. \n2. Subs. by the A.O. 1937, for “Government of India”. \n3. Subs. by the A.O. 1950, for “Provincial Government”. \nIndiaCode\n\n\n32 \n \n1[(d)A gives B a bond for the repayment of Rs. 1,000 with interest at 12 per cent. at the end of six months, with a stipulation \nthat, in case of default, interest shall be payable at the rate of 75 per cent. from the date of default. This is a stipulation by way of \npenalty, and B",
+            "text_sha256": "aa0c202aa347de516e774e7901d1a3f10a1e6583e199214f0959cea754f7693a",
+            "court": null,
+            "decision_date": null,
+            "document_type": "statutory_extract",
+            "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+            "score": 19.864578950255986,
+            "index": 6950
+          },
+          "query_mention": true
+        }
+      ]
+    }
+  ]
+}

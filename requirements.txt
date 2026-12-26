@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+PyMuPDF
+numpy
+scipy
+scikit-learn
+joblib
+psutil
+httpx
+torch
+transformers==4.57.3
+sentencepiece
